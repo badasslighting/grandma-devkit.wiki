@@ -9,6 +9,29 @@ Accepted values for properties that take an option list. The number is the store
 | 0 | `1000` |
 | 1 | `100` |
 
+## AgendaTool
+
+| Value | Names |
+|--:|---|
+| 0 | `Select` |
+| 1 | `Store` |
+| 2 | `Delete` |
+| 3 | `Cut` |
+| 4 | `Copy` |
+| 5 | `Paste` |
+| 6 | `Call` |
+| 7 | `Edit` |
+
+## AgendaViewMode
+
+| Value | Names |
+|--:|---|
+| 0 | `Sheet` |
+| 1 | `Year` |
+| 2 | `Month` |
+| 3 | `Week` |
+| 4 | `Day` |
+
 ## AlignmentH
 
 | Value | Names |
@@ -493,6 +516,15 @@ Accepted values for properties that take an option list. The number is the store
 | 1 | `RowFirst` |
 | 2 | `ColumnFirst` |
 
+## ClockSources
+
+| Value | Names |
+|--:|---|
+| 0 | `Session Time` |
+| 1 | `Timecode` |
+| 2 | `Time Zone` |
+| 3 | `Timer` |
+
 ## ColorDisplayMode
 
 | Value | Names |
@@ -560,6 +592,15 @@ Accepted values for properties that take an option list. The number is the store
 | 3 | `3` |
 | 4 | `4` |
 | 5 | `5` |
+
+## ContentSheetCueMode
+
+| Value | Names |
+|--:|---|
+| 0 | `Current Cue` |
+| 1 | `Previous Cue` |
+| 2 | `Next Cue` |
+| 3 | `Manual` |
 
 ## CopyCueOnly
 
@@ -659,6 +700,14 @@ Accepted values for properties that take an option list. The number is the store
 | 1 | `Number` |
 | 2 | `Num+Name` |
 | 3 | `All` |
+
+## CuePartAppearanceContent
+
+| Value | Names |
+|--:|---|
+| 0 | `Off` |
+| 1 | `Number` |
+| 2 | `Num+Name` |
 
 ## CuePartMode
 
@@ -805,6 +854,22 @@ Accepted values for properties that take an option list. The number is the store
 | 5 | `BigOrSmall` |
 | 6 | `LongOrSmall` |
 | 7 | `BigLongSmall` |
+
+## DispView
+
+| Value | Names |
+|--:|---|
+| 0 | `Realtime` |
+| 1 | `Timing` |
+| 2 | `CPU` |
+| 3 | `Memory` |
+| 4 | `CPU Temp` |
+| 5 | `GPU Temp` |
+| 6 | `Sys Temp` |
+| 7 | `Fan` |
+| 8 | `Details` |
+| 9 | `HDD` |
+| 10 | `Network` |
 
 ## DMXBreak
 
@@ -1005,6 +1070,20 @@ Accepted values for properties that take an option list. The number is the store
 | Value | Names |
 |--:|---|
 | 2147483647 | ``, `None` |
+
+## ECPlay
+
+| Value | Names |
+|--:|---|
+| 0 | `off`, `No`, `0`, `false` |
+| 1 | `Yes`, ``, `on`, `true`, `1` |
+
+## ECRec
+
+| Value | Names |
+|--:|---|
+| 0 | `off`, `No`, `0`, `false` |
+| 1 | `Yes`, ``, `on`, `true`, `1` |
 
 ## EncoderBarContext
 
@@ -1422,6 +1501,17 @@ Accepted values for properties that take an option list. The number is the store
 | 25 | `25 fps` |
 | 30 | `30 fps` |
 | 60 | `60 fps` |
+
+## FrameFormatClockSource
+
+| Value | Names |
+|--:|---|
+| 0 | `<Clock Source>` |
+| 24 | `24 fps` |
+| 25 | `25 fps` |
+| 30 | `30 fps` |
+| 60 | `60 fps` |
+| 100 | `Seconds` |
 
 ## FrameFormatDefault
 
@@ -2984,6 +3074,28 @@ Accepted values for properties that take an option list. The number is the store
 | 3 | `Normal` |
 | 4 | `High` |
 
+## RDMLampOnMode
+
+| Value | Names |
+|--:|---|
+| 0 | `LAMP_ON_MODE_OFF` |
+| 1 | `LAMP_ON_MODE_DMX` |
+| 2 | `LAMP_ON_MODE_ON` |
+| 3 | `LAMP_ON_MODE_AFTER_CAL` |
+| 128 | `Manufacturer-Specific Modes` |
+
+## RDMLampState
+
+| Value | Names |
+|--:|---|
+| 0 | `LAMP_OFF` |
+| 1 | `LAMP_ON` |
+| 2 | `LAMP_STRIKE` |
+| 3 | `LAMP_STANDBY` |
+| 4 | `LAMP_NOT_PRESENT` |
+| 127 | `LAMP_ERROR` |
+| 128 | `Manufacturer-Specific States` |
+
 ## RDMManufacturerId
 
 | Value | Names |
@@ -3584,6 +3696,31 @@ Accepted values for properties that take an option list. The number is the store
 | 32767 | `RESERVED FOR PROTOTYPING/EXPERIMENTAL USE ONLY f` |
 | 65535 | `ESTA1` |
 
+## RDMPidValueDisplayInvert
+
+| Value | Names |
+|--:|---|
+| 0 | `Off` |
+| 1 | `On` |
+| 2 | `Auto` |
+
+## RDMPidValueResetDevice
+
+| Value | Names |
+|--:|---|
+| 0 | `` |
+| 1 | `Warm` |
+| 255 | `Cold` |
+
+## RDMPowerStateDefines
+
+| Value | Names |
+|--:|---|
+| 0 | `POWER_STATE_FULL_OFF` |
+| 1 | `POWER_STATE_SHUTDOWN` |
+| 2 | `POWER_STATE_STANDBY` |
+| 255 | `POWER_STATE_NORMAL` |
+
 ## RDMProductCategory
 
 | Value | Names |
@@ -4029,6 +4166,26 @@ Accepted values for properties that take an option list. The number is the store
 | 1 | `Selected` |
 | 2 | `LastGo` |
 
+## SessionTimeStyle
+
+| Value | Names |
+|--:|---|
+| 0 | `Digital` |
+| 1 | `Date DD-MM-YYYY` |
+| 2 | `Date MM-DD-YYYY` |
+| 3 | `Digital AM/PM` |
+| 4 | `Dawn` |
+| 5 | `Sunrise` |
+| 6 | `Sunset` |
+| 7 | `Dusk` |
+
+## SessionTimeStyleTZ
+
+| Value | Names |
+|--:|---|
+| 0 | `Digital` |
+| 3 | `Digital AM/PM` |
+
 ## ShadowMapQuality
 
 | Value | Names |
@@ -4143,6 +4300,16 @@ Accepted values for properties that take an option list. The number is the store
 |--:|---|
 | 0 | `In` |
 | 1 | `Out` |
+
+## SoundPoolAction
+
+| Value | Names |
+|--:|---|
+| 2 | `Toggle` |
+| 3 | `Go+` |
+| 10 | `Pause` |
+| 11 | `Off` |
+| 255 | `None` |
 
 ## SoundValues
 
@@ -4481,6 +4648,18 @@ Accepted values for properties that take an option list. The number is the store
 | 3 | `NameNote` |
 | 4 | `None` |
 
+## TimecodePoolAction
+
+| Value | Names |
+|--:|---|
+| 1 | `Select` |
+| 2 | `Toggle` |
+| 3 | `Go+` |
+| 10 | `Pause` |
+| 11 | `Off` |
+| 12 | `Top` |
+| 255 | `None` |
+
 ## TimecodeSelectionTarget
 
 | Value | Names |
@@ -4502,6 +4681,17 @@ Accepted values for properties that take an option list. The number is the store
 |--:|---|
 | 0 | `All Users` |
 | 1 | `Single User` |
+
+## TimecodeSlotPoolAction
+
+| Value | Names |
+|--:|---|
+| 1 | `Select` |
+| 2 | `Toggle` |
+| 3 | `Go+` |
+| 10 | `Pause` |
+| 11 | `Off` |
+| 255 | `None` |
 
 ## TimecodeSlotShort
 
@@ -4547,6 +4737,14 @@ Accepted values for properties that take an option list. The number is the store
 | Value | Names |
 |--:|---|
 | 9223372036854775807 | `Default` |
+
+## TimeDisplayClockFormat
+
+| Value | Names |
+|--:|---|
+| 2 | `10.11:23:45` |
+| 3 | `251:23:45` |
+| 255 | `Default` |
 
 ## TimeDisplayFormat
 
@@ -4604,6 +4802,14 @@ Accepted values for properties that take an option list. The number is the store
 | 9223372036854775805 | `No Speed` |
 | 9223372036854775806 | `Swap Speed` |
 | 9223372036854775807 | `None` |
+
+## TimerAction
+
+| Value | Names |
+|--:|---|
+| 1 | `Select` |
+| 2 | `Toggle` |
+| 255 | `None` |
 
 ## TimeRecipeSpeed
 
@@ -5044,6 +5250,16 @@ Accepted values for properties that take an option list. The number is the store
 | 1 | `Valid` |
 | 2 | `Expired` |
 
+## VideoPoolAction
+
+| Value | Names |
+|--:|---|
+| 2 | `Toggle` |
+| 3 | `Go+` |
+| 10 | `Pause` |
+| 11 | `Off` |
+| 255 | `None` |
+
 ## VirtualKeyCode
 
 | Value | Names |
@@ -5206,6 +5422,18 @@ Accepted values for properties that take an option list. The number is the store
 | 3 | `Background` |
 | 4 | `Release` |
 
+## WeekDay
+
+| Value | Names |
+|--:|---|
+| 0 | `Monday` |
+| 1 | `Tuesday` |
+| 2 | `Wednesday` |
+| 3 | `Thursday` |
+| 4 | `Friday` |
+| 5 | `Saturday` |
+| 6 | `Sunday` |
+
 ## WheelMode
 
 | Value | Names |
@@ -5260,6 +5488,14 @@ Accepted values for properties that take an option list. The number is the store
 | 4 | `Wing4` |
 | 5 | `Wing5` |
 | 6 | `Wing6` |
+
+## WorldAction
+
+| Value | Names |
+|--:|---|
+| 1 | `Select` |
+| 15 | `SelFix` |
+| 255 | `None` |
 
 ## XFadeMode
 

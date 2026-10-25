@@ -31,7 +31,7 @@ Properties of every object class in the grandMA3 object tree (onPC 2.5.1), as li
 
 ## ActivationGroups
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [ActivationGroup](MA3-Properties#activationgroup).
 
 ## Addon
 
@@ -47,11 +47,11 @@ No properties beyond the common ones.
 
 ## Addons
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Addon](MA3-Properties#addon).
 
 ## AddonVariables
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Agendas
 
@@ -644,27 +644,27 @@ No properties beyond the common ones.
 
 ## ApiDMX
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## ApiGeneral
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## ApiMessageBox
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## ApiObject
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## ApiProgress
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## ApiPSN
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Appearance
 
@@ -758,15 +758,15 @@ No properties beyond the common ones.
 
 ## ArtNetDataCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Art-Net-Data](MA3-Properties#art-net-data).
 
 ## ArtNetNodeCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## ArtNetTimecodeCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Art-Net-Timecode](MA3-Properties#art-net-timecode).
 
 ## AtFilter
 
@@ -826,23 +826,23 @@ No properties beyond the common ones.
 
 ## AttributeDefinitions
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [DeactivationGroups](MA3-Properties#deactivationgroups), [ActivationGroups](MA3-Properties#activationgroups), [FeatureGroups](MA3-Properties#featuregroups), [Attributes](MA3-Properties#attributes).
 
 ## Attributes
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Attribute](MA3-Properties#attribute).
 
 ## AudioInDescriptions
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [AudioInDeviceDescription](MA3-Properties#audioindevicedescription).
 
 ## AudioInDeviceDescription
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## AutoCreateSettings
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## AutoLayout
 
@@ -1477,7 +1477,7 @@ No properties beyond the common ones.
 
 ## BitmapPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Bitmaps
 
@@ -1874,11 +1874,40 @@ No properties beyond the common ones.
 
 ## Classes
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Class](MA3-Properties#class).
+
+## ClockWindowSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `PIXELCOLOR` | RGBA8 |  |  |
+| `CLOCKSOURCE` | UInt8 |  | [ClockSources](MA3-Enums#clocksources) |
+| `TCSLOT` | UInt8 |  | NoName |
+| `TIMEDISPLAYFORMAT` | UInt8 |  | [TimeDisplayClockFormat](MA3-Enums#timedisplayclockformat) |
+| `FRAMEREADOUT` | UInt8 |  | [FrameFormatClockSource](MA3-Enums#frameformatclocksource) |
+| `TIMEZONE` | Float |  |  |
+| `TIMEZONESTR` | String |  |  |
+| `TITLEPREFIX` | String |  |  |
+| `TIMERINDEX` | UInt32 |  |  |
+| `SHOWSECONDFRACTALS` | Bool |  | [YesNo](MA3-Enums#yesno) |
+| `SESSIONTIMESTYLE` | UInt8 |  | [SessionTimeStyle](MA3-Enums#sessiontimestyle) |
+| `SESSIONTIMESTYLETZ` | UInt8 |  | [SessionTimeStyleTZ](MA3-Enums#sessiontimestyletz) |
 
 ## ClockWindowSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## CloningWindowSettings
 
@@ -2107,7 +2136,7 @@ No properties beyond the common ones.
 
 ## Cmdlines
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Cmdline](MA3-Properties#cmdline).
 
 ## Color
 
@@ -2130,7 +2159,7 @@ No properties beyond the common ones.
 
 ## ColorDefCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [ColorDefGroup](MA3-Properties#colordefgroup).
 
 ## ColorDefGroup
 
@@ -2148,7 +2177,7 @@ No properties beyond the common ones.
 
 ## ColorGroups
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [ColorGroup](MA3-Properties#colorgroup).
 
 ## ColorPickerSettings
 
@@ -2175,11 +2204,11 @@ No properties beyond the common ones.
 
 ## ColorPickerSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## ColorSpaceCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## ColorTheme
 
@@ -2187,9 +2216,27 @@ No properties beyond the common ones.
 |---|---|:-:|---|
 | `FILENAME` | String |  |  |
 
+## CommandlineWindowSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `SHOWCOMMANDLINEFIELD` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+
 ## CommandlineWindowSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## CommandWingBarContainer
 
@@ -2446,11 +2493,123 @@ No properties beyond the common ones.
 
 ## ContentManager
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
+
+## ContentSheetSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `TRANSPOSED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `ADJUSTCOLUMNS` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `NOFIXEDCOLUMNS` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `MERGECELLS` | UInt32 |  | [SheetSettingsMergeMode](MA3-Enums#sheetsettingsmergemode) |
+| `FORCEEXPANDED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `REMEMBERSORTING` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `ROWHEIGHTFACTOR` | Float |  |  |
+| `COLUMNSCOUNT` | UInt32 |  |  |
+| `CONTENTFILTERTYPE` | String |  |  |
+| `GRIDCOLUMNCONFIGURATIONTYPE` | String | yes |  |
+| `SELECTEDCOLUMNCONFIGURATION` | Handle |  |  |
+| `SETALLVISIBLE` | Method |  |  |
+| `SETALLINVISIBLE` | Method |  |  |
+| `RESETCOLUMNORDER` | Method |  |  |
+| `SHOWMASKTOOLBAR` | UInt16 |  | [YesNo](MA3-Enums#yesno) |
+| `MASK1` | Handle |  |  |
+| `MASK2` | Handle |  |  |
+| `MASK3` | Handle |  |  |
+| `MASK4` | Handle |  |  |
+| `MASK5` | Handle |  |  |
+| `MASK6` | Handle |  |  |
+| `MASK7` | Handle |  |  |
+| `MASK8` | Handle |  |  |
+| `MASK9` | Handle |  |  |
+| `MASK10` | Handle |  |  |
+| `MASK11` | Handle |  |  |
+| `MASK12` | Handle |  |  |
+| `MASK13` | Handle |  |  |
+| `MASK14` | Handle |  |  |
+| `MASK15` | Handle |  |  |
+| `MASK16` | Handle |  |  |
+| `MASKLISTINDEX` | Int8 |  |  |
+| `LINKCALLEDMASK` | UInt16 |  | [YesNo](MA3-Enums#yesno) |
+| `LINKSELECTEDMASK` | UInt16 |  | [YesNo](MA3-Enums#yesno) |
+| `MASKDISABLED` | UInt16 |  | [YesNo](MA3-Enums#yesno) |
+| `FIXEDTARGET` | Handle |  |  |
+| `LINKTYPE` | UInt8 |  | [SequenceLinkType](MA3-Enums#sequencelinktype) |
+| `SHOWSTEPS` | Bool |  | [YesNo](MA3-Enums#yesno) |
+| `SEQUENCEPLAYBACKSTATUS` | Bool |  | [YesNo](MA3-Enums#yesno) |
+| `SEQUENCESETTINGS` | Bool |  | [YesNo](MA3-Enums#yesno) |
+| `CUESETTINGS` | Bool |  | [YesNo](MA3-Enums#yesno) |
+| `CUETIMING` | Bool |  | [YesNo](MA3-Enums#yesno) |
+| `MIBSETTINGS` | Bool |  | [YesNo](MA3-Enums#yesno) |
+| `PRESETTIMING` | Bool |  | [YesNo](MA3-Enums#yesno) |
+| `COMPRESSEDTIMING` | Bool |  | [YesNo](MA3-Enums#yesno) |
+| `CMD` | Bool |  | [YesNo](MA3-Enums#yesno) |
+| `LOOPS` | Bool |  | [YesNo](MA3-Enums#yesno) |
+| `TRACKSHEET` | Bool |  | [YesNo](MA3-Enums#yesno) |
+| `STEP` | UInt8 |  |  |
+| `LINEHEIGHT` | UInt8 |  | [LineHeights](MA3-Enums#lineheights) |
+| `READOUT` | Int8 |  | [ValueReadoutModeAuto](MA3-Enums#valuereadoutmodeauto) |
+| `SPEED` | Int8 |  | [SpeedReadoutModeAuto](MA3-Enums#speedreadoutmodeauto) |
+| `PRESETREADOUT` | Int8 |  | [PresetReadoutModeAuto](MA3-Enums#presetreadoutmodeauto) |
+| `RECIPEPRESETREADOUT` | Int8 |  | [RecipePresetReadoutMode](MA3-Enums#recipepresetreadoutmode) |
+| `CHANNELSETREADOUT` | UInt8 |  | [ChannelSetReadoutMode](MA3-Enums#channelsetreadoutmode) |
+| `LAYER` | Int8 |  | [TrackLayerAuto](MA3-Enums#tracklayerauto) |
+| `FEATURESORT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `FIXTURESORT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `SHOWLAYERTOOLBAR` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `AUTOSCROLL` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `CUEONLY` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `COUNTDOWN` | UInt32 |  | [SequenceCountdown](MA3-Enums#sequencecountdown) |
+| `SHOWRECIPES` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `SHOWNOTES` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `FEATUREGRAPHIC` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `TESTCOMMAND` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `CUEPARTAPPEARANCE` | UInt32 |  | [CuePartAppearance](MA3-Enums#cuepartappearance) |
+| `TIMEDISPLAYFORMAT` | UInt8 |  | [TimeDisplayFormatDefault](MA3-Enums#timedisplayformatdefault) |
+| `FRAMEREADOUT` | UInt8 |  | [FrameFormatDefault](MA3-Enums#frameformatdefault) |
+| `COLORMODE` | Int8 |  | [ColorDisplayModeAuto](MA3-Enums#colordisplaymodeauto) |
+| `SPLITSIZE` | Int16 |  |  |
+| `CONTENTSHEETCUEMODE` | UInt32 |  | [ContentSheetCueMode](MA3-Enums#contentsheetcuemode) |
+| `SHOWTRACKED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `FIXTURESELECT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `SHOWPARTS` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `SHOWMANUALCUESELECTION` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `SHEETMODE` | UInt32 |  | [SheetMode](MA3-Enums#sheetmode) |
+| `SHOWNAMEFIELD` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `SHOWIDTYPE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `SORTMODE` | UInt32 |  | [FixtureSheetSortMode](MA3-Enums#fixturesheetsortmode) |
+| `GROUPBYIDTYPE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `MANUALCUE` | Handle |  |  |
+| `IDTYPE1` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `IDTYPE2` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `IDTYPE3` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `IDTYPE4` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `IDTYPE5` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `IDTYPE6` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `IDTYPE7` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `IDTYPE8` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `IDTYPE9` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `IDTYPE10` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `IDTYPE11` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `IDTYPE12` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `CUEPARTAPPEARANCECONTENT` | UInt8 |  | [CuePartAppearanceContent](MA3-Enums#cuepartappearancecontent) |
 
 ## ContentSheetSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## ConvertTask
 
@@ -2482,7 +2641,7 @@ No properties beyond the common ones.
 
 ## CRIs
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Cue
 
@@ -2547,7 +2706,7 @@ No properties beyond the common ones.
 
 ## DeactivationGroups
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [DeactivationGroup](MA3-Properties#deactivationgroup).
 
 ## DefaultDisplayPosition
 
@@ -2577,11 +2736,11 @@ No properties beyond the common ones.
 
 ## DefaultDisplayPositions
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [DefaultDisplayPosition](MA3-Properties#defaultdisplayposition).
 
 ## DefaultDisplayPositionsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [DefaultDisplayPositions](MA3-Properties#defaultdisplaypositions).
 
 ## DefaultPlaybackSettings
 
@@ -2636,7 +2795,7 @@ No properties beyond the common ones.
 
 ## Devices
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [MouseCollect](MA3-Properties#mousecollect), [Keyboard](MA3-Properties#keyboard), [Touch](MA3-Properties#touch), [GestureManager](MA3-Properties#gesturemanager).
 
 ## DialogButton
 
@@ -3087,23 +3246,23 @@ No properties beyond the common ones.
 
 ## DisplayCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Display](MA3-Properties#display).
 
 ## DisplaySurfaces
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## DMX
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## DMXAddress
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## DmxAddresses
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [DMXAddress](MA3-Properties#dmxaddress).
 
 ## DMXChannel
 
@@ -3125,7 +3284,7 @@ No properties beyond the common ones.
 
 ## DMXChannels
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [DMXChannel](MA3-Properties#dmxchannel).
 
 ## DmxCurve
 
@@ -3215,11 +3374,11 @@ No properties beyond the common ones.
 
 ## DMXModes
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [DMXMode](MA3-Properties#dmxmode).
 
 ## DMXProtocols
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [ArtNet](MA3-Properties#artnet), [sACN](MA3-Properties#sacn).
 
 ## DmxRemotes
 
@@ -3230,7 +3389,7 @@ No properties beyond the common ones.
 
 ## DMXRoot
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## DMXSheetSettings
 
@@ -3279,7 +3438,7 @@ No properties beyond the common ones.
 
 ## DmxSheetSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## DmxUniverse
 
@@ -3304,7 +3463,7 @@ No properties beyond the common ones.
 
 ## DmxUniverses
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [DmxUniverse](MA3-Properties#dmxuniverse).
 
 ## Drive
 
@@ -3321,7 +3480,7 @@ No properties beyond the common ones.
 
 ## DriveCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Drive](MA3-Properties#drive).
 
 ## Element
 
@@ -3375,7 +3534,7 @@ No properties beyond the common ones.
 
 ## Emitters
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Encoder
 
@@ -3745,9 +3904,38 @@ No properties beyond the common ones.
 |---|---|:-:|---|
 | `DEFAULTSLOADED` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
 
+## EncoderBarWindowSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `SHOWGRANDMASTER` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `FADEENCODER` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `SHOWFUNCTIONSELECTOR` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `SHOWENCODERLABEL` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `SHOWUSERSETTINGS` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `SHOWTOOLPOPUPS` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `SHOWENCODERBANK` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `SHOWLAYERTOOLBAR` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `SHOWSCREENENCODER` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `SHOWTIMEBUTTONS` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `SHOWSTEPBUTTONS` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `SHOWENCODERPAGESELECTOR` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+
 ## EncoderBarWindowSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## EncoderControl
 
@@ -3953,7 +4141,7 @@ No properties beyond the common ones.
 
 ## EncoderDefinitions
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [EncoderDefinition](MA3-Properties#encoderdefinition).
 
 ## EncoderLinkButton
 
@@ -4266,7 +4454,7 @@ No properties beyond the common ones.
 
 ## EncoderPage
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Encoder](MA3-Properties#encoder).
 
 ## Environments
 
@@ -4274,9 +4462,39 @@ No properties beyond the common ones.
 |---|---|:-:|---|
 | `ACTIVEENVIRONMENT` | UInt8 |  | [SelectedEnvironment](MA3-Enums#selectedenvironment) |
 
+## ExecConfigPoolSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `SHOWEMPTY` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLOR` | RGBA8 |  |  |
+| `EMPTYCOLOR` | RGBA8 |  |  |
+| `FORNONECOLOR` | RGBA8 |  |  |
+| `FORSOMECOLOR` | RGBA8 |  |  |
+| `FORALLCOLOR` | RGBA8 |  |  |
+| `SHOWBOTTOMMENU` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `RIGHTCLICKTOEDIT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `OBJECTACTIONENABLED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLUMNSCOUNT` | UInt32 |  | [DefinedPoolColumns](MA3-Enums#definedpoolcolumns) |
+| `DATAPOOL` | Handle |  |  |
+| `POOLTYPE` | UInt8 |  | [Pooltype](MA3-Enums#pooltype) |
+| `EXECUTORSTYLE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+
 ## ExecConfigPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## ExecEditorSettings
 
@@ -4489,7 +4707,7 @@ No properties beyond the common ones.
 
 ## ExecutorFixation
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## ExecutorKeyStatus
 
@@ -4637,7 +4855,7 @@ No properties beyond the common ones.
 
 ## FaderDefinitions
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [FaderDefinition](MA3-Properties#faderdefinition).
 
 ## FakeFilteredSheetSettingsFilter
 
@@ -4663,7 +4881,7 @@ No properties beyond the common ones.
 
 ## FeatureGroups
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [FeatureGroup](MA3-Properties#featuregroup).
 
 ## File
 
@@ -4776,7 +4994,7 @@ No properties beyond the common ones.
 
 ## FilteredSheetSettingsFilterCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [FakeFilteredSheetSettingsFilter](MA3-Properties#fakefilteredsheetsettingsfilter).
 
 ## FilterPoolSettings
 
@@ -4811,7 +5029,7 @@ No properties beyond the common ones.
 
 ## FilterPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## FilterRuleAndCollect
 
@@ -5044,7 +5262,7 @@ No properties beyond the common ones.
 
 ## Fixtures
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Fixture](MA3-Properties#fixture).
 
 ## FixtureSheetColumnAttributeFilter
 
@@ -5189,11 +5407,11 @@ No properties beyond the common ones.
 
 ## FixtureSheetGridData
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## FixtureSheetRowFilter
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## FixtureSheetSettings
 
@@ -5271,7 +5489,7 @@ No properties beyond the common ones.
 
 ## FixtureSheetSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## FixtureType
 
@@ -5380,7 +5598,7 @@ No properties beyond the common ones.
 
 ## FixtureTypesOverview
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [FixtureTypeFake](MA3-Properties#fixturetypefake).
 
 ## Font
 
@@ -5395,23 +5613,23 @@ No properties beyond the common ones.
 
 ## Fonts
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Font](MA3-Properties#font).
 
 ## FTFilters
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## FTMacros
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## FTPresets
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## FTRDMPersonalityCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## FTSubfixture
 
@@ -5548,7 +5766,7 @@ No properties beyond the common ones.
 
 ## GamutCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Gel
 
@@ -5574,11 +5792,44 @@ No properties beyond the common ones.
 
 ## GelPools
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [GelPool](MA3-Properties#gelpool).
+
+## GelPoolSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `SHOWEMPTY` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLOR` | RGBA8 |  |  |
+| `EMPTYCOLOR` | RGBA8 |  |  |
+| `FORNONECOLOR` | RGBA8 |  |  |
+| `FORSOMECOLOR` | RGBA8 |  |  |
+| `FORALLCOLOR` | RGBA8 |  |  |
+| `SHOWBOTTOMMENU` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `RIGHTCLICKTOEDIT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `OBJECTACTIONENABLED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLUMNSCOUNT` | UInt32 |  | [DefinedPoolColumns](MA3-Enums#definedpoolcolumns) |
+| `DATAPOOL` | Handle |  |  |
+| `POOLTYPE` | UInt8 |  | [Pooltype](MA3-Enums#pooltype) |
+| `EXECUTORSTYLE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `DISPLAYPOOL` | String |  |  |
+| `SHOWNAME` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `SHOWKEY` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
 
 ## GelPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## GeneratorPoolSettings
 
@@ -5612,7 +5863,7 @@ No properties beyond the common ones.
 
 ## GeneratorPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Generators
 
@@ -5622,7 +5873,7 @@ No properties beyond the common ones.
 
 ## GeneratorTypes
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Bitmaps](MA3-Properties#bitmaps), [Generators](MA3-Properties#generators).
 
 ## Geometries
 
@@ -5655,7 +5906,7 @@ No properties beyond the common ones.
 
 ## GestureManager
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## GlobalSettings
 
@@ -5869,11 +6120,11 @@ No properties beyond the common ones.
 
 ## GraphicsRoot
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [ShaderProgramCollect](MA3-Properties#shaderprogramcollect), [TextureCollect](MA3-Properties#texturecollect), [MonitorCollect](MA3-Properties#monitorcollect), [PultCollect](MA3-Properties#pultcollect).
 
 ## GridBase
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [FixtureSheetGridData](MA3-Properties#fixturesheetgriddata), [GridSelection](MA3-Properties#gridselection), [GridSettings](MA3-Properties#gridsettings).
 
 ## GridColumn
 
@@ -5897,7 +6148,7 @@ No properties beyond the common ones.
 
 ## GridColumnConfigurationCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [RecipeGridColumnConfiguration](MA3-Properties#recipegridcolumnconfiguration), [GridColumnConfiguration](MA3-Properties#gridcolumnconfiguration), [FixtureChannelGridColumnConfiguration](MA3-Properties#fixturechannelgridcolumnconfiguration), [TrackSheetGridColumnConfiguration](MA3-Properties#tracksheetgridcolumnconfiguration), [TimecodeGridColumnConfiguration](MA3-Properties#timecodegridcolumnconfiguration), [DBObjectGridColumnConfiguration](MA3-Properties#dbobjectgridcolumnconfiguration), [FixtureTypeEditorColumnConfiguration](MA3-Properties#fixturetypeeditorcolumnconfiguration).
 
 ## GridColumnFilter
 
@@ -5926,7 +6177,7 @@ No properties beyond the common ones.
 
 ## GridColumnRegistry
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [GridColumnConfiguration](MA3-Properties#gridcolumnconfiguration), [DBObjectGridColumnConfiguration](MA3-Properties#dbobjectgridcolumnconfiguration).
 
 ## GridContentFilter
 
@@ -6130,7 +6381,7 @@ No properties beyond the common ones.
 
 ## GroupPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Groups
 
@@ -6303,7 +6554,7 @@ No properties beyond the common ones.
 
 ## Hardkeys
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Hardkey](MA3-Properties#hardkey).
 
 ## HardwareConfiguration
 
@@ -6314,7 +6565,7 @@ No properties beyond the common ones.
 
 ## HardwareConfigurations
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [HardwareConfiguration](MA3-Properties#hardwareconfiguration).
 
 ## HardwareIoConnectors
 
@@ -6330,11 +6581,11 @@ No properties beyond the common ones.
 
 ## HardwareStatus
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [ExecutorKeyStatus](MA3-Properties#executorkeystatus), [BatteryStatus](MA3-Properties#batterystatus).
 
 ## HelperWindowSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## HelpViewerWindowSettings
 
@@ -6365,7 +6616,7 @@ No properties beyond the common ones.
 
 ## HostTypes
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [NetworkStations](MA3-Properties#networkstations).
 
 ## IDs
 
@@ -6376,7 +6627,7 @@ No properties beyond the common ones.
 
 ## IDTypes
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [IDs](MA3-Properties#ids).
 
 ## Image
 
@@ -6769,11 +7020,11 @@ No properties beyond the common ones.
 
 ## ItemCollectColumns
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Item](MA3-Properties#item).
 
 ## ItemCollectRows
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Item](MA3-Properties#item).
 
 ## Key
 
@@ -6788,7 +7039,7 @@ No properties beyond the common ones.
 
 ## Keyboard
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## KeyboardKey
 
@@ -6808,7 +7059,7 @@ No properties beyond the common ones.
 
 ## KeyboardLayouts
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [KeyboardLayout](MA3-Properties#keyboardlayout).
 
 ## KeyboardShortcut
 
@@ -7012,7 +7263,7 @@ No properties beyond the common ones.
 
 ## Layers
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [FixtureLayer](MA3-Properties#fixturelayer).
 
 ## Layout
 
@@ -7073,7 +7324,7 @@ No properties beyond the common ones.
 
 ## LayoutCameraObject
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## LayoutElementDefaults
 
@@ -7108,11 +7359,41 @@ No properties beyond the common ones.
 
 ## LayoutElementDefaultsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [LayoutElementDefaults](MA3-Properties#layoutelementdefaults).
+
+## LayoutPoolSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `SHOWEMPTY` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLOR` | RGBA8 |  |  |
+| `EMPTYCOLOR` | RGBA8 |  |  |
+| `FORNONECOLOR` | RGBA8 |  |  |
+| `FORSOMECOLOR` | RGBA8 |  |  |
+| `FORALLCOLOR` | RGBA8 |  |  |
+| `SHOWBOTTOMMENU` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `RIGHTCLICKTOEDIT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `OBJECTACTIONENABLED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLUMNSCOUNT` | UInt32 |  | [DefinedPoolColumns](MA3-Enums#definedpoolcolumns) |
+| `DATAPOOL` | Handle |  |  |
+| `POOLTYPE` | UInt8 |  | [Pooltype](MA3-Enums#pooltype) |
+| `EXECUTORSTYLE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
 
 ## LayoutPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Layouts
 
@@ -7164,7 +7445,7 @@ No properties beyond the common ones.
 
 ## LayoutViewSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## LedDefinition
 
@@ -7320,7 +7601,7 @@ No properties beyond the common ones.
 
 ## LoadedPlaybacks
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## LocalSettings
 
@@ -7368,7 +7649,7 @@ No properties beyond the common ones.
 
 ## LogInterface
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [TimeLogBuffer](MA3-Properties#timelogbuffer).
 
 ## LogoButton
 
@@ -7569,7 +7850,7 @@ No properties beyond the common ones.
 
 ## MacroPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Macros
 
@@ -7644,27 +7925,27 @@ No properties beyond the common ones.
 
 ## MasterPoolGrand
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [MasterGrand](MA3-Properties#mastergrand).
 
 ## MasterPoolPlayback
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [MasterPlayback](MA3-Properties#masterplayback).
 
 ## MasterPoolSelected
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [MasterSelected](MA3-Properties#masterselected).
 
 ## MasterPoolSpeed
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [MasterSpeed](MA3-Properties#masterspeed).
 
 ## MasterPoolTiming
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [MasterTiming](MA3-Properties#mastertiming).
 
 ## Masters
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [MasterPoolSelected](MA3-Properties#masterpoolselected), [MasterPoolGrand](MA3-Properties#masterpoolgrand), [MasterPoolSpeed](MA3-Properties#masterpoolspeed), [MasterPoolPlayback](MA3-Properties#masterpoolplayback), [MasterPoolTiming](MA3-Properties#masterpooltiming).
 
 ## MasterSelected
 
@@ -7736,7 +8017,7 @@ No properties beyond the common ones.
 
 ## MasterWindowSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Material
 
@@ -8081,7 +8362,7 @@ No properties beyond the common ones.
 
 ## MatricksPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## MatricksWindowSettings
 
@@ -8209,11 +8490,11 @@ No properties beyond the common ones.
 
 ## MessageCategory
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [MessagePriority](MA3-Properties#messagepriority).
 
 ## MessageCenter
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## MessageCenterInfoButton
 
@@ -8405,11 +8686,11 @@ No properties beyond the common ones.
 
 ## MessageGridSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## MessageNotificationSettings
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [MessageCategory](MA3-Properties#messagecategory).
 
 ## MessagePriority
 
@@ -8430,19 +8711,19 @@ No properties beyond the common ones.
 
 ## MIDIDeviceDescription
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## MidiInDescriptions
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [MIDIDeviceDescription](MA3-Properties#mididevicedescription).
 
 ## MidiMonitor
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## MidiOutDescriptions
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [MIDIDeviceDescription](MA3-Properties#mididevicedescription).
 
 ## MIDIRemotes
 
@@ -8453,7 +8734,7 @@ No properties beyond the common ones.
 
 ## MidiSettings
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## MidiShowControl
 
@@ -8523,7 +8804,7 @@ No properties beyond the common ones.
 
 ## MonitorCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Monitor](MA3-Properties#monitor).
 
 ## Mouse
 
@@ -8537,7 +8818,7 @@ No properties beyond the common ones.
 
 ## MouseCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Mouse](MA3-Properties#mouse).
 
 ## MouseDevices
 
@@ -8550,15 +8831,15 @@ No properties beyond the common ones.
 
 ## MultiPatchBase
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## MVRFileCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## MVRServiceCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## MVRxchange
 
@@ -8570,7 +8851,7 @@ No properties beyond the common ones.
 
 ## NDI
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## NEParamsStatusIcon
 
@@ -8742,15 +9023,19 @@ No properties beyond the common ones.
 
 ## NetworkStations
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [NetworkStation](MA3-Properties#networkstation).
 
 ## Notifications
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [RDMAbsentNotification](MA3-Properties#rdmabsentnotification).
 
 ## NtpMonitor
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
+
+## Object
+
+Container with no properties of its own beyond the common ones.
 
 ## ObjectSelection
 
@@ -8816,7 +9101,7 @@ No properties beyond the common ones.
 
 ## Output
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## OutputConfiguration
 
@@ -8965,7 +9250,7 @@ No properties beyond the common ones.
 
 ## PagePoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Pages
 
@@ -8975,7 +9260,7 @@ No properties beyond the common ones.
 
 ## Parameters
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Part
 
@@ -9605,7 +9890,7 @@ No properties beyond the common ones.
 
 ## PhaserRecipeGroupedByFilterAttributeFake
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [PhaserRecipeFilterAttributeFake](MA3-Properties#phaserrecipefilterattributefake).
 
 ## PhaserRecipeStep
 
@@ -9615,7 +9900,7 @@ No properties beyond the common ones.
 
 ## PhaserRecipeSteps
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [PhaserRecipeStep](MA3-Properties#phaserrecipestep).
 
 ## PhaserRecipeValueSource
 
@@ -9651,15 +9936,15 @@ No properties beyond the common ones.
 
 ## PhaserStepsPredefinedCurves
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## PhysicalDescriptions
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Emitters](MA3-Properties#emitters), [CRIs](MA3-Properties#cris), [FTFilters](MA3-Properties#ftfilters), [PhysicalProperties](MA3-Properties#physicalproperties), [ColorSpaceCollect](MA3-Properties#colorspacecollect), [GamutCollect](MA3-Properties#gamutcollect).
 
 ## PhysicalProperties
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [PhysicalPropertiesData](MA3-Properties#physicalpropertiesdata).
 
 ## PhysicalPropertiesData
 
@@ -10458,7 +10743,7 @@ No properties beyond the common ones.
 
 ## PlaybackTable
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## PlaybackViewExecutorBar
 
@@ -10620,7 +10905,7 @@ No properties beyond the common ones.
 
 ## PlaybackWindowSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## PluginPoolSettings
 
@@ -10655,7 +10940,7 @@ No properties beyond the common ones.
 
 ## PluginPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## PluginPreferences
 
@@ -10665,7 +10950,7 @@ No properties beyond the common ones.
 
 ## PluginPreferencesCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [PluginPreferences](MA3-Properties#pluginpreferences).
 
 ## Plugins
 
@@ -10862,7 +11147,7 @@ No properties beyond the common ones.
 
 ## PoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## PoolTitleContextButton
 
@@ -11285,7 +11570,7 @@ No properties beyond the common ones.
 
 ## PresetAllPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## PresetBar
 
@@ -11420,21 +11705,149 @@ No properties beyond the common ones.
 | `FUNCTIONSELECTORCHANGED` | Action |  |  |
 | `ENCODERREADOUTSELECTORCHANGED` | Action |  |  |
 
+## PresetBeamPoolSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `SHOWEMPTY` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLOR` | RGBA8 |  |  |
+| `EMPTYCOLOR` | RGBA8 |  |  |
+| `FORNONECOLOR` | RGBA8 |  |  |
+| `FORSOMECOLOR` | RGBA8 |  |  |
+| `FORALLCOLOR` | RGBA8 |  |  |
+| `SHOWBOTTOMMENU` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `RIGHTCLICKTOEDIT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `OBJECTACTIONENABLED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLUMNSCOUNT` | UInt32 |  | [DefinedPoolColumns](MA3-Enums#definedpoolcolumns) |
+| `DATAPOOL` | Handle |  |  |
+| `POOLTYPE` | UInt8 |  | [Pooltype](MA3-Enums#pooltype) |
+| `EXECUTORSTYLE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `DISPLAYMODE` | UInt8 |  | [PresetDisplayMode](MA3-Enums#presetdisplaymode) |
+| `ACTION` | UInt8 |  | [PresetAction](MA3-Enums#presetaction) |
+
 ## PresetBeamPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
+
+## PresetColorPoolSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `SHOWEMPTY` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLOR` | RGBA8 |  |  |
+| `EMPTYCOLOR` | RGBA8 |  |  |
+| `FORNONECOLOR` | RGBA8 |  |  |
+| `FORSOMECOLOR` | RGBA8 |  |  |
+| `FORALLCOLOR` | RGBA8 |  |  |
+| `SHOWBOTTOMMENU` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `RIGHTCLICKTOEDIT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `OBJECTACTIONENABLED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLUMNSCOUNT` | UInt32 |  | [DefinedPoolColumns](MA3-Enums#definedpoolcolumns) |
+| `DATAPOOL` | Handle |  |  |
+| `POOLTYPE` | UInt8 |  | [Pooltype](MA3-Enums#pooltype) |
+| `EXECUTORSTYLE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `DISPLAYMODE` | UInt8 |  | [PresetDisplayMode](MA3-Enums#presetdisplaymode) |
+| `ACTION` | UInt8 |  | [PresetAction](MA3-Enums#presetaction) |
 
 ## PresetColorPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
+
+## PresetControlPoolSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `SHOWEMPTY` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLOR` | RGBA8 |  |  |
+| `EMPTYCOLOR` | RGBA8 |  |  |
+| `FORNONECOLOR` | RGBA8 |  |  |
+| `FORSOMECOLOR` | RGBA8 |  |  |
+| `FORALLCOLOR` | RGBA8 |  |  |
+| `SHOWBOTTOMMENU` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `RIGHTCLICKTOEDIT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `OBJECTACTIONENABLED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLUMNSCOUNT` | UInt32 |  | [DefinedPoolColumns](MA3-Enums#definedpoolcolumns) |
+| `DATAPOOL` | Handle |  |  |
+| `POOLTYPE` | UInt8 |  | [Pooltype](MA3-Enums#pooltype) |
+| `EXECUTORSTYLE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `DISPLAYMODE` | UInt8 |  | [PresetDisplayMode](MA3-Enums#presetdisplaymode) |
+| `ACTION` | UInt8 |  | [PresetAction](MA3-Enums#presetaction) |
 
 ## PresetControlPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
+
+## PresetDimmerPoolSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `SHOWEMPTY` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLOR` | RGBA8 |  |  |
+| `EMPTYCOLOR` | RGBA8 |  |  |
+| `FORNONECOLOR` | RGBA8 |  |  |
+| `FORSOMECOLOR` | RGBA8 |  |  |
+| `FORALLCOLOR` | RGBA8 |  |  |
+| `SHOWBOTTOMMENU` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `RIGHTCLICKTOEDIT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `OBJECTACTIONENABLED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLUMNSCOUNT` | UInt32 |  | [DefinedPoolColumns](MA3-Enums#definedpoolcolumns) |
+| `DATAPOOL` | Handle |  |  |
+| `POOLTYPE` | UInt8 |  | [Pooltype](MA3-Enums#pooltype) |
+| `EXECUTORSTYLE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `DISPLAYMODE` | UInt8 |  | [PresetDisplayMode](MA3-Enums#presetdisplaymode) |
+| `ACTION` | UInt8 |  | [PresetAction](MA3-Enums#presetaction) |
 
 ## PresetDimmerPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## PresetDynamicPoolSettings
 
@@ -11470,7 +11883,7 @@ No properties beyond the common ones.
 
 ## PresetDynamicPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## PresetEditorSettings
 
@@ -11707,17 +12120,81 @@ No properties beyond the common ones.
 | `CHECKFORSCREENENCODERS` | Bool |  |  |
 | `CLI` | Bool |  |  |
 
+## PresetFocusPoolSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `SHOWEMPTY` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLOR` | RGBA8 |  |  |
+| `EMPTYCOLOR` | RGBA8 |  |  |
+| `FORNONECOLOR` | RGBA8 |  |  |
+| `FORSOMECOLOR` | RGBA8 |  |  |
+| `FORALLCOLOR` | RGBA8 |  |  |
+| `SHOWBOTTOMMENU` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `RIGHTCLICKTOEDIT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `OBJECTACTIONENABLED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLUMNSCOUNT` | UInt32 |  | [DefinedPoolColumns](MA3-Enums#definedpoolcolumns) |
+| `DATAPOOL` | Handle |  |  |
+| `POOLTYPE` | UInt8 |  | [Pooltype](MA3-Enums#pooltype) |
+| `EXECUTORSTYLE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `DISPLAYMODE` | UInt8 |  | [PresetDisplayMode](MA3-Enums#presetdisplaymode) |
+| `ACTION` | UInt8 |  | [PresetAction](MA3-Enums#presetaction) |
+
 ## PresetFocusPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
+
+## PresetGoboPoolSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `SHOWEMPTY` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLOR` | RGBA8 |  |  |
+| `EMPTYCOLOR` | RGBA8 |  |  |
+| `FORNONECOLOR` | RGBA8 |  |  |
+| `FORSOMECOLOR` | RGBA8 |  |  |
+| `FORALLCOLOR` | RGBA8 |  |  |
+| `SHOWBOTTOMMENU` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `RIGHTCLICKTOEDIT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `OBJECTACTIONENABLED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLUMNSCOUNT` | UInt32 |  | [DefinedPoolColumns](MA3-Enums#definedpoolcolumns) |
+| `DATAPOOL` | Handle |  |  |
+| `POOLTYPE` | UInt8 |  | [Pooltype](MA3-Enums#pooltype) |
+| `EXECUTORSTYLE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `DISPLAYMODE` | UInt8 |  | [PresetDisplayMode](MA3-Enums#presetdisplaymode) |
+| `ACTION` | UInt8 |  | [PresetAction](MA3-Enums#presetaction) |
 
 ## PresetGoboPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## PresetPools
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Presets](MA3-Properties#presets).
 
 ## PresetPoolSettings
 
@@ -11753,11 +12230,43 @@ No properties beyond the common ones.
 
 ## PresetPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
+
+## PresetPositionPoolSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `SHOWEMPTY` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLOR` | RGBA8 |  |  |
+| `EMPTYCOLOR` | RGBA8 |  |  |
+| `FORNONECOLOR` | RGBA8 |  |  |
+| `FORSOMECOLOR` | RGBA8 |  |  |
+| `FORALLCOLOR` | RGBA8 |  |  |
+| `SHOWBOTTOMMENU` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `RIGHTCLICKTOEDIT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `OBJECTACTIONENABLED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLUMNSCOUNT` | UInt32 |  | [DefinedPoolColumns](MA3-Enums#definedpoolcolumns) |
+| `DATAPOOL` | Handle |  |  |
+| `POOLTYPE` | UInt8 |  | [Pooltype](MA3-Enums#pooltype) |
+| `EXECUTORSTYLE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `DISPLAYMODE` | UInt8 |  | [PresetDisplayMode](MA3-Enums#presetdisplaymode) |
+| `ACTION` | UInt8 |  | [PresetAction](MA3-Enums#presetaction) |
 
 ## PresetPositionPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Presets
 
@@ -11768,9 +12277,41 @@ No properties beyond the common ones.
 | `PRESETMODE` | UInt8 |  | [PresetModeWithoutDefault](MA3-Enums#presetmodewithoutdefault) |
 | `CUEPART` | UInt32 |  | [CuePartMode](MA3-Enums#cuepartmode) |
 
+## PresetShapersPoolSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `SHOWEMPTY` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLOR` | RGBA8 |  |  |
+| `EMPTYCOLOR` | RGBA8 |  |  |
+| `FORNONECOLOR` | RGBA8 |  |  |
+| `FORSOMECOLOR` | RGBA8 |  |  |
+| `FORALLCOLOR` | RGBA8 |  |  |
+| `SHOWBOTTOMMENU` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `RIGHTCLICKTOEDIT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `OBJECTACTIONENABLED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLUMNSCOUNT` | UInt32 |  | [DefinedPoolColumns](MA3-Enums#definedpoolcolumns) |
+| `DATAPOOL` | Handle |  |  |
+| `POOLTYPE` | UInt8 |  | [Pooltype](MA3-Enums#pooltype) |
+| `EXECUTORSTYLE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `DISPLAYMODE` | UInt8 |  | [PresetDisplayMode](MA3-Enums#presetdisplaymode) |
+| `ACTION` | UInt8 |  | [PresetAction](MA3-Enums#presetaction) |
+
 ## PresetShapersPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## PresetSheetFilter
 
@@ -11786,9 +12327,41 @@ No properties beyond the common ones.
 |---|---|:-:|---|
 | `OBJECTLIST` | Custom |  |  |
 
+## PresetVideoPoolSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `SHOWEMPTY` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLOR` | RGBA8 |  |  |
+| `EMPTYCOLOR` | RGBA8 |  |  |
+| `FORNONECOLOR` | RGBA8 |  |  |
+| `FORSOMECOLOR` | RGBA8 |  |  |
+| `FORALLCOLOR` | RGBA8 |  |  |
+| `SHOWBOTTOMMENU` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `RIGHTCLICKTOEDIT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `OBJECTACTIONENABLED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLUMNSCOUNT` | UInt32 |  | [DefinedPoolColumns](MA3-Enums#definedpoolcolumns) |
+| `DATAPOOL` | Handle |  |  |
+| `POOLTYPE` | UInt8 |  | [Pooltype](MA3-Enums#pooltype) |
+| `EXECUTORSTYLE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `DISPLAYMODE` | UInt8 |  | [PresetDisplayMode](MA3-Enums#presetdisplaymode) |
+| `ACTION` | UInt8 |  | [PresetAction](MA3-Enums#presetaction) |
+
 ## PresetVideoPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## PreviewSettings
 
@@ -11807,11 +12380,11 @@ No properties beyond the common ones.
 
 ## ProgLayer
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## ProgLayers
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [ProgLayer](MA3-Properties#proglayer).
 
 ## ProgPart
 
@@ -12343,7 +12916,7 @@ No properties beyond the common ones.
 
 ## Protocols
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [RDMFixtureType](MA3-Properties#rdmfixturetype).
 
 ## Proxy
 
@@ -12409,7 +12982,7 @@ No properties beyond the common ones.
 
 ## PsrExtraData
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [GoboImages](MA3-Properties#goboimages), [Meshes](MA3-Properties#meshes).
 
 ## Pult
 
@@ -12423,11 +12996,52 @@ No properties beyond the common ones.
 
 ## PultCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Pult](MA3-Properties#pult).
+
+## Quickey
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `CODE` | Int32 |  | [VirtualKeyCode](MA3-Enums#virtualkeycode) |
+
+## QuickeyPoolSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `SHOWEMPTY` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLOR` | RGBA8 |  |  |
+| `EMPTYCOLOR` | RGBA8 |  |  |
+| `FORNONECOLOR` | RGBA8 |  |  |
+| `FORSOMECOLOR` | RGBA8 |  |  |
+| `FORALLCOLOR` | RGBA8 |  |  |
+| `SHOWBOTTOMMENU` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `RIGHTCLICKTOEDIT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `OBJECTACTIONENABLED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLUMNSCOUNT` | UInt32 |  | [DefinedPoolColumns](MA3-Enums#definedpoolcolumns) |
+| `DATAPOOL` | Handle |  |  |
+| `POOLTYPE` | UInt8 |  | [Pooltype](MA3-Enums#pooltype) |
+| `EXECUTORSTYLE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
 
 ## QuickeyPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Quickeys
 
@@ -12438,13 +13052,41 @@ No properties beyond the common ones.
 
 ## RDMAbsentNotification
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## RDMData
 
 | Property | Type | Read-only | Values |
 |---|---|:-:|---|
 | `ENABLE` | Bool |  | [YesNo](MA3-Enums#yesno) |
+
+## RDMFixture
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `UID` | UInt64 | yes |  |
+| `MANUFACTURER` | UInt16 | yes |  |
+| `RDMFIXTURETYPE` | Handle | yes |  |
+| `DMXPERSONALITY` | UInt64 |  |  |
+| `DMXSTART` | UInt64 |  |  |
+| `IDENTIFY` | UInt64 |  | [Yes](MA3-Enums#yes) |
+| `PANINVERT` | UInt64 |  | [Yes](MA3-Enums#yes) |
+| `TILTINVERT` | UInt64 |  | [Yes](MA3-Enums#yes) |
+| `DEVICEHOURS` | UInt64 |  |  |
+| `DISPLAYINVERT` | UInt64 |  | [RDMPidValueDisplayInvert](MA3-Enums#rdmpidvaluedisplayinvert) |
+| `DISPLAYLEVEL` | UInt64 |  |  |
+| `LAMPSTATE` | UInt64 |  | [RDMLampState](MA3-Enums#rdmlampstate) |
+| `LAMPHOURS` | UInt64 |  |  |
+| `LAMPSTRIKES` | UInt64 |  |  |
+| `LAMPONMODE` | UInt64 |  | [RDMLampOnMode](MA3-Enums#rdmlamponmode) |
+| `DEVICEPOWERCYCLES` | UInt64 |  |  |
+| `PANTILTSWAP` | UInt64 |  | [Yes](MA3-Enums#yes) |
+| `POWERSTATE` | UInt64 |  | [RDMPowerStateDefines](MA3-Enums#rdmpowerstatedefines) |
+| `PROXIEDDEVICES` | UInt64 | yes |  |
+| `RESETDEVICE` | UInt64 |  | [RDMPidValueResetDevice](MA3-Enums#rdmpidvalueresetdevice) |
+| `FACTORYDEFAULTS` | UInt64 |  | [Yes](MA3-Enums#yes) |
+| `FIXTURE` | Handle |  |  |
+| `ACTIVE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
 
 ## RDMFixtureType
 
@@ -12459,15 +13101,52 @@ No properties beyond the common ones.
 
 ## RDMFixtureTypes
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
+
+## RDMPort
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `UNIVERSEINDEX` | UInt64 | yes |  |
 
 ## RDMPorts
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
+
+## RdmWindowSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `TRANSPOSED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `ADJUSTCOLUMNS` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `NOFIXEDCOLUMNS` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `MERGECELLS` | UInt32 |  | [SheetSettingsMergeMode](MA3-Enums#sheetsettingsmergemode) |
+| `FORCEEXPANDED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `REMEMBERSORTING` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `ROWHEIGHTFACTOR` | Float |  |  |
+| `COLUMNSCOUNT` | UInt32 |  |  |
+| `CONTENTFILTERTYPE` | String |  |  |
+| `GRIDCOLUMNCONFIGURATIONTYPE` | String | yes |  |
+| `SELECTEDCOLUMNCONFIGURATION` | Handle |  |  |
+| `SETALLVISIBLE` | Method |  |  |
+| `SETALLINVISIBLE` | Method |  |  |
+| `RESETCOLUMNORDER` | Method |  |  |
 
 ## RdmWindowSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## RecipeEditor
 
@@ -12537,7 +13216,7 @@ No properties beyond the common ones.
 
 ## Relations
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## ReleaseFile
 
@@ -12551,7 +13230,7 @@ No properties beyond the common ones.
 
 ## Remotes
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [DCRemotes](MA3-Properties#dcremotes), [MIDIRemotes](MA3-Properties#midiremotes), [DmxRemotes](MA3-Properties#dmxremotes).
 
 ## RenderQualities
 
@@ -12716,7 +13395,7 @@ No properties beyond the common ones.
 
 ## Revisions
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Revision](MA3-Properties#revision).
 
 ## RTChannel
 
@@ -12739,7 +13418,7 @@ No properties beyond the common ones.
 
 ## RTChannels
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [RTChannel](MA3-Properties#rtchannel).
 
 ## RunningPlaybacks
 
@@ -12789,7 +13468,7 @@ No properties beyond the common ones.
 
 ## RunningPlaybacksSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## RunningPlaybacksSheetSettings
 
@@ -12858,11 +13537,11 @@ No properties beyond the common ones.
 
 ## sACNDataCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [sACNData](MA3-Properties#sacndata).
 
 ## sACNDiscoveryCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## SampleStatusIcon
 
@@ -13012,7 +13691,7 @@ No properties beyond the common ones.
 
 ## ScreenConfigurations
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [ScreenConfig](MA3-Properties#screenconfig).
 
 ## ScreenContent
 
@@ -13042,7 +13721,7 @@ No properties beyond the common ones.
 
 ## ScreenEncoder
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [ScreenEncoderDirection](MA3-Properties#screenencoderdirection).
 
 ## ScreenEncoderBar
 
@@ -13369,11 +14048,11 @@ No properties beyond the common ones.
 
 ## ScreenEncoderDirection
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## ScribbleEdit
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Scribbles
 
@@ -14709,7 +15388,7 @@ No properties beyond the common ones.
 
 ## SelectionViewSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## SensorStatusIcon
 
@@ -14940,7 +15619,7 @@ No properties beyond the common ones.
 
 ## SequencePoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Sequences
 
@@ -15052,15 +15731,15 @@ No properties beyond the common ones.
 
 ## SequenceSheetSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Session
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Sessions
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Session](MA3-Properties#session).
 
 ## Shader
 
@@ -15072,11 +15751,11 @@ No properties beyond the common ones.
 
 ## ShaderProgram
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Shader](MA3-Properties#shader).
 
 ## ShaderProgramCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [ShaderProgram](MA3-Properties#shaderprogram).
 
 ## Shape
 
@@ -15241,7 +15920,7 @@ No properties beyond the common ones.
 
 ## ShapePoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## ShaperWindowSettings
 
@@ -15469,7 +16148,7 @@ No properties beyond the common ones.
 
 ## ShowDeletedData
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## ShowMetaData
 
@@ -15617,7 +16296,7 @@ No properties beyond the common ones.
 
 ## ShowSettings
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [DefaultPlaybackSettings](MA3-Properties#defaultplaybacksettings), [GlobalSettings](MA3-Properties#globalsettings), [MidiSettings](MA3-Properties#midisettings), [SoundSettings](MA3-Properties#soundsettings), [TimecodeStatuses](MA3-Properties#timecodestatuses), [Variables](MA3-Properties#variables), [AddonVariables](MA3-Properties#addonvariables), [ShowMetaData](MA3-Properties#showmetadata), [ShowDeletedData](MA3-Properties#showdeleteddata), [ScreenEncoder](MA3-Properties#screenencoder).
 
 ## ShowVKButton
 
@@ -15788,27 +16467,88 @@ No properties beyond the common ones.
 
 ## SmartViewPool
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
+
+## SmartViewSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `SHOWEMPTY` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLOR` | RGBA8 |  |  |
+| `EMPTYCOLOR` | RGBA8 |  |  |
+| `FORNONECOLOR` | RGBA8 |  |  |
+| `FORSOMECOLOR` | RGBA8 |  |  |
+| `FORALLCOLOR` | RGBA8 |  |  |
+| `SHOWBOTTOMMENU` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `RIGHTCLICKTOEDIT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `OBJECTACTIONENABLED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLUMNSCOUNT` | UInt32 |  | [DefinedPoolColumns](MA3-Enums#definedpoolcolumns) |
+| `DATAPOOL` | Handle |  |  |
+| `POOLTYPE` | UInt8 |  | [Pooltype](MA3-Enums#pooltype) |
+| `EXECUTORSTYLE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
 
 ## SmartViewSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## SoftwareVersions
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## SoundChannel
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## SoundChannels
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [SoundChannel](MA3-Properties#soundchannel).
+
+## SoundPoolSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `SHOWEMPTY` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLOR` | RGBA8 |  |  |
+| `EMPTYCOLOR` | RGBA8 |  |  |
+| `FORNONECOLOR` | RGBA8 |  |  |
+| `FORSOMECOLOR` | RGBA8 |  |  |
+| `FORALLCOLOR` | RGBA8 |  |  |
+| `SHOWBOTTOMMENU` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `RIGHTCLICKTOEDIT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `OBJECTACTIONENABLED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLUMNSCOUNT` | UInt32 |  | [DefinedPoolColumns](MA3-Enums#definedpoolcolumns) |
+| `DATAPOOL` | Handle |  |  |
+| `POOLTYPE` | UInt8 |  | [Pooltype](MA3-Enums#pooltype) |
+| `EXECUTORSTYLE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `ACTION` | UInt8 |  | [SoundPoolAction](MA3-Enums#soundpoolaction) |
 
 ## SoundPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Sounds
 
@@ -15819,7 +16559,7 @@ No properties beyond the common ones.
 
 ## SoundSettings
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Space
 
@@ -15841,7 +16581,7 @@ No properties beyond the common ones.
 
 ## Spaces
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Space](MA3-Properties#space).
 
 ## SpecialExecSection
 
@@ -16164,7 +16904,7 @@ No properties beyond the common ones.
 
 ## SpecialExecutorPages
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [SpecialExecutors](MA3-Properties#specialexecutors).
 
 ## SpecialExecutors
 
@@ -16201,7 +16941,7 @@ No properties beyond the common ones.
 
 ## SpecialWindowSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Stage
 
@@ -16251,7 +16991,7 @@ No properties beyond the common ones.
 
 ## Stages
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Stage](MA3-Properties#stage).
 
 ## StandardRecipe
 
@@ -16409,7 +17149,7 @@ No properties beyond the common ones.
 
 ## StationSettings
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [TimeConfig](MA3-Properties#timeconfig), [LocalSettings](MA3-Properties#localsettings), [DefaultDisplayPositionsCollect](MA3-Properties#defaultdisplaypositionscollect), [DeskLightsCollect](MA3-Properties#desklightscollect), [DisplaySurfaces](MA3-Properties#displaysurfaces).
 
 ## StatusArea
 
@@ -16552,7 +17292,7 @@ No properties beyond the common ones.
 
 ## StatusCenter
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [StatusCenterEntry](MA3-Properties#statuscenterentry).
 
 ## StatusCenterEntry
 
@@ -16877,7 +17617,7 @@ No properties beyond the common ones.
 
 ## StorePreferencesExec
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## StorePreferencesGroup
 
@@ -17039,11 +17779,11 @@ No properties beyond the common ones.
 
 ## StorePreferencesViews
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [FixtureSheetSettingsCollect](MA3-Properties#fixturesheetsettingscollect), [DmxSheetSettingsCollect](MA3-Properties#dmxsheetsettingscollect), [SequenceSheetSettingsCollect](MA3-Properties#sequencesheetsettingscollect), [ContentSheetSettingsCollect](MA3-Properties#contentsheetsettingscollect), [View3DSettingsCollect](MA3-Properties#view3dsettingscollect), [MessageGridSettingsCollect](MA3-Properties#messagegridsettingscollect), [RunningPlaybacksSettingsCollect](MA3-Properties#runningplaybackssettingscollect), [ClockWindowSettingsCollect](MA3-Properties#clockwindowsettingscollect), [SmartViewSettingsCollect](MA3-Properties#smartviewsettingscollect), [PoolSettingsCollect](MA3-Properties#poolsettingscollect), [PresetPoolSettingsCollect](MA3-Properties#presetpoolsettingscollect), [CommandlineWindowSettingsCollect](MA3-Properties#commandlinewindowsettingscollect), [HelperWindowSettingsCollect](MA3-Properties#helperwindowsettingscollect), [SelectionViewSettingsCollect](MA3-Properties#selectionviewsettingscollect), [SysteminfoWindowSettingsCollect](MA3-Properties#systeminfowindowsettingscollect), [SysmonWindowSettingsCollect](MA3-Properties#sysmonwindowsettingscollect), [WindowSettingsCollect](MA3-Properties#windowsettingscollect), [GelPoolSettingsCollect](MA3-Properties#gelpoolsettingscollect), [TimecodeWindowSettingsCollect](MA3-Properties#timecodewindowsettingscollect), [WindowAgendaSettingsCollect](MA3-Properties#windowagendasettingscollect), [WindowPhaserEditorSettingsCollect](MA3-Properties#windowphasereditorsettingscollect), [ColorPickerSettingsCollect](MA3-Properties#colorpickersettingscollect), [RdmWindowSettingsCollect](MA3-Properties#rdmwindowsettingscollect), [SpecialWindowSettingsCollect](MA3-Properties#specialwindowsettingscollect), [EncoderBarWindowSettingsCollect](MA3-Properties#encoderbarwindowsettingscollect), [LayoutViewSettingsCollect](MA3-Properties#layoutviewsettingscollect), [WindowInfoSettingsCollect](MA3-Properties#windowinfosettingscollect), [PlaybackWindowSettingsCollect](MA3-Properties#playbackwindowsettingscollect), [BitmapPoolSettingsCollect](MA3-Properties#bitmappoolsettingscollect), [ExecConfigPoolSettingsCollect](MA3-Properties#execconfigpoolsettingscollect), [FilterPoolSettingsCollect](MA3-Properties#filterpoolsettingscollect), [GeneratorPoolSettingsCollect](MA3-Properties#generatorpoolsettingscollect), [GroupPoolSettingsCollect](MA3-Properties#grouppoolsettingscollect), [LayoutPoolSettingsCollect](MA3-Properties#layoutpoolsettingscollect), [MacroPoolSettingsCollect](MA3-Properties#macropoolsettingscollect), [MatricksPoolSettingsCollect](MA3-Properties#matrickspoolsettingscollect), [PagePoolSettingsCollect](MA3-Properties#pagepoolsettingscollect), [PluginPoolSettingsCollect](MA3-Properties#pluginpoolsettingscollect), [QuickeyPoolSettingsCollect](MA3-Properties#quickeypoolsettingscollect), [SequencePoolSettingsCollect](MA3-Properties#sequencepoolsettingscollect), [TimecodePoolSettingsCollect](MA3-Properties#timecodepoolsettingscollect), [TimerPoolSettingsCollect](MA3-Properties#timerpoolsettingscollect), [WorldPoolSettingsCollect](MA3-Properties#worldpoolsettingscollect), [PresetDynamicPoolSettingsCollect](MA3-Properties#presetdynamicpoolsettingscollect), [PresetAllPoolSettingsCollect](MA3-Properties#presetallpoolsettingscollect), [PresetDimmerPoolSettingsCollect](MA3-Properties#presetdimmerpoolsettingscollect), [PresetPositionPoolSettingsCollect](MA3-Properties#presetpositionpoolsettingscollect), [PresetGoboPoolSettingsCollect](MA3-Properties#presetgobopoolsettingscollect), [PresetColorPoolSettingsCollect](MA3-Properties#presetcolorpoolsettingscollect), [PresetBeamPoolSettingsCollect](MA3-Properties#presetbeampoolsettingscollect), [PresetFocusPoolSettingsCollect](MA3-Properties#presetfocuspoolsettingscollect), [PresetControlPoolSettingsCollect](MA3-Properties#presetcontrolpoolsettingscollect), [PresetShapersPoolSettingsCollect](MA3-Properties#presetshaperspoolsettingscollect), [PresetVideoPoolSettingsCollect](MA3-Properties#presetvideopoolsettingscollect), [SoundPoolSettingsCollect](MA3-Properties#soundpoolsettingscollect), [TimecodeSlotPoolSettingsCollect](MA3-Properties#timecodeslotpoolsettingscollect), [VideoPoolSettingsCollect](MA3-Properties#videopoolsettingscollect), [ShapePoolSettingsCollect](MA3-Properties#shapepoolsettingscollect), [MasterWindowSettingsCollect](MA3-Properties#masterwindowsettingscollect).
 
 ## SubfixtureOverview
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [FTSubfixture](MA3-Properties#ftsubfixture).
 
 ## SwipeButton
 
@@ -17467,17 +18207,52 @@ No properties beyond the common ones.
 | `DEFAULTSLOADED` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
 | `POOLOBJECTCONTENTSIZELIMITATION` | Int64 | yes |  |
 
+## SysmonWindowSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+
 ## SysmonWindowSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
+
+## SysteminfoWindowSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `DISPVIEW` | UInt8 |  | [DispView](MA3-Enums#dispview) |
 
 ## SysteminfoWindowSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## TabRegistry
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Tag
 
@@ -17563,23 +18338,23 @@ No properties beyond the common ones.
 
 ## Temp
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Cmdlines](MA3-Properties#cmdlines), [LogInterface](MA3-Properties#loginterface), [TestRGBInterface](MA3-Properties#testrgbinterface), [ScribbleEdit](MA3-Properties#scribbleedit), [LoadedPlaybacks](MA3-Properties#loadedplaybacks), [DriveCollect](MA3-Properties#drivecollect), [PultCollect](MA3-Properties#pultcollect), [Camera](MA3-Properties#camera), [ReleaseFile](MA3-Properties#releasefile), [SoundChannels](MA3-Properties#soundchannels), [ProgLayers](MA3-Properties#proglayers), [TempNetworkInterfaces](MA3-Properties#tempnetworkinterfaces), [LayoutCameraObject](MA3-Properties#layoutcameraobject), [Timezones](MA3-Properties#timezones), [MidiInDescriptions](MA3-Properties#midiindescriptions), [MidiOutDescriptions](MA3-Properties#midioutdescriptions), [AudioInDescriptions](MA3-Properties#audioindescriptions), [RenderQuality](MA3-Properties#renderquality), [MultiPatchBase](MA3-Properties#multipatchbase), [ColorTheme](MA3-Properties#colortheme), [TempMVRExchange](MA3-Properties#tempmvrexchange), [ConvertTask](MA3-Properties#converttask), [NtpMonitor](MA3-Properties#ntpmonitor), [MidiMonitor](MA3-Properties#midimonitor), [Filter](MA3-Properties#filter), [PhaserStepsPredefinedCurves](MA3-Properties#phaserstepspredefinedcurves).
 
 ## TempMVRExchange
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [MVRServiceCollect](MA3-Properties#mvrservicecollect), [MVRFileCollect](MA3-Properties#mvrfilecollect).
 
 ## TempNetworkInterfaces
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [TempNetworkRemoteInterfaceCollect](MA3-Properties#tempnetworkremoteinterfacecollect).
 
 ## TempNetworkRemoteInterfaceCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## TemporaryWindowSettings
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [SequenceSheetSettings](MA3-Properties#sequencesheetsettings), [TimecodeWindowSettings](MA3-Properties#timecodewindowsettings), [PatchEditorSettings](MA3-Properties#patcheditorsettings), [PatchLiveSettings](MA3-Properties#patchlivesettings), [MatricksWindowSettings](MA3-Properties#matrickswindowsettings), [PresetEditorSettings](MA3-Properties#preseteditorsettings), [WindowPhaserEditorSettings](MA3-Properties#windowphasereditorsettings), [FixtureEditorSettings](MA3-Properties#fixtureeditorsettings), [ExecEditorSettings](MA3-Properties#execeditorsettings), [View3DSettings](MA3-Properties#view3dsettings), [RenderQuality](MA3-Properties#renderquality), [WindowInfoSettings](MA3-Properties#windowinfosettings), [SelectionViewSettings](MA3-Properties#selectionviewsettings), [CloningWindowSettings](MA3-Properties#cloningwindowsettings), [SequencePoolSettings](MA3-Properties#sequencepoolsettings), [GroupPoolSettings](MA3-Properties#grouppoolsettings), [PresetPoolSettings](MA3-Properties#presetpoolsettings), [PagePoolSettings](MA3-Properties#pagepoolsettings), [MacroPoolSettings](MA3-Properties#macropoolsettings), [PoolSettings](MA3-Properties#poolsettings), [RunningPlaybacksSettings](MA3-Properties#runningplaybackssettings), [MessageCenterSettings](MA3-Properties#messagecentersettings), [RecipeSheetSettings](MA3-Properties#recipesheetsettings), [ShapeSheetSettings](MA3-Properties#shapesheetsettings), [FixtureTypeEditorSettings](MA3-Properties#fixturetypeeditorsettings), [DmxModeEditorSettings](MA3-Properties#dmxmodeeditorsettings), [MasterWindowSettings](MA3-Properties#masterwindowsettings), [DMXSheetSettings](MA3-Properties#dmxsheetsettings), [AtFilterSettings](MA3-Properties#atfiltersettings).
 
 ## TempStoreSettings
 
@@ -17633,7 +18408,7 @@ No properties beyond the common ones.
 
 ## TestRGBInterface
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Texture
 
@@ -17653,7 +18428,47 @@ No properties beyond the common ones.
 
 ## Textures
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Texture](MA3-Properties#texture), [SecureTexture](MA3-Properties#securetexture), [Backdrop](MA3-Properties#backdrop).
+
+## Timecode
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `CURSOR` | Int64SignedTime |  |  |
+| `DURATION` | Int64SignedTime |  |  |
+| `OFFSETTCSLOT` | Int64SignedTime |  |  |
+| `RAWOFFSETTCSLOT` | Int64 |  |  |
+| `RAWDURATION` | Int64 |  |  |
+| `LOOPMODE` | UInt8 |  | [LoopMode](MA3-Enums#loopmode) |
+| `LOOPCOUNT` | UInt32 |  |  |
+| `TIMEMARKERS` | Handle | yes |  |
+| `TCSLOT` | Int8 |  |  |
+| `AUTOSTART` | UInt64 |  | [YesNo](MA3-Enums#yesno) |
+| `AUTOSTOP` | UInt64 |  | [YesNo](MA3-Enums#yesno) |
+| `SWITCHOFF` | UInt64 |  | [PlaybacksOff](MA3-Enums#playbacksoff) |
+| `GOTO` | UInt64 |  | [RecordGo](MA3-Enums#recordgo) |
+| `ASSERTPREVEVENTS` | UInt64 |  | [YesNo](MA3-Enums#yesno) |
+| `PLAYBACKANDRECORD` | UInt64 |  | [EventsPlaybackRecord](MA3-Enums#eventsplaybackrecord) |
+| `RECORDTIMEDCUES` | UInt64 | yes | [YesNo](MA3-Enums#yesno) |
+| `RECORDCUECOMMANDS` | UInt64 | yes | [YesNo](MA3-Enums#yesno) |
+| `RECORDMACROEVENTS` | UInt64 | yes | [YesNo](MA3-Enums#yesno) |
+| `RECORDREMOTEEVENTS` | UInt64 |  | [YesNo](MA3-Enums#yesno) |
+| `USERBITS` | UInt32 |  |  |
+| `TIMEDISPLAYFORMAT` | UInt8 |  | [TimeDisplayFormatDefault](MA3-Enums#timedisplayformatdefault) |
+| `FRAMEREADOUT` | UInt8 |  | [FrameFormatDefault](MA3-Enums#frameformatdefault) |
+| `RESTARTOPTION` | UInt8 |  | [RestartOption](MA3-Enums#restartoption) |
+| `TYPE` | String | yes |  |
+| `USER` | String | yes |  |
+| `LOADFROMDEFAULT` | Method |  |  |
+| `SAVETODEFAULT` | Method |  |  |
+| `STARTRECORDING` | Method |  |  |
+| `STOPRECORDING` | Method |  |  |
+| `ISRECORDING` | Method |  |  |
 
 ## TimecodeGridColumnConfiguration
 
@@ -17676,9 +18491,40 @@ No properties beyond the common ones.
 | `INCLUSIVE` | Bool |  | [YesNo](MA3-Enums#yesno) |
 | `BITS` | Custom |  |  |
 
+## TimecodePoolSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `SHOWEMPTY` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLOR` | RGBA8 |  |  |
+| `EMPTYCOLOR` | RGBA8 |  |  |
+| `FORNONECOLOR` | RGBA8 |  |  |
+| `FORSOMECOLOR` | RGBA8 |  |  |
+| `FORALLCOLOR` | RGBA8 |  |  |
+| `SHOWBOTTOMMENU` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `RIGHTCLICKTOEDIT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `OBJECTACTIONENABLED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLUMNSCOUNT` | UInt32 |  | [DefinedPoolColumns](MA3-Enums#definedpoolcolumns) |
+| `DATAPOOL` | Handle |  |  |
+| `POOLTYPE` | UInt8 |  | [Pooltype](MA3-Enums#pooltype) |
+| `EXECUTORSTYLE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `ACTION` | UInt8 |  | [TimecodePoolAction](MA3-Enums#timecodepoolaction) |
+
 ## TimecodePoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## TimecodeRecStatusIcon
 
@@ -17822,17 +18668,48 @@ No properties beyond the common ones.
 |---|---|:-:|---|
 | `DEFAULTSLOADED` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
 
+## TimecodeSlotPoolSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `SHOWEMPTY` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLOR` | RGBA8 |  |  |
+| `EMPTYCOLOR` | RGBA8 |  |  |
+| `FORNONECOLOR` | RGBA8 |  |  |
+| `FORSOMECOLOR` | RGBA8 |  |  |
+| `FORALLCOLOR` | RGBA8 |  |  |
+| `SHOWBOTTOMMENU` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `RIGHTCLICKTOEDIT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `OBJECTACTIONENABLED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLUMNSCOUNT` | UInt32 |  | [DefinedPoolColumns](MA3-Enums#definedpoolcolumns) |
+| `DATAPOOL` | Handle |  |  |
+| `POOLTYPE` | UInt8 |  | [Pooltype](MA3-Enums#pooltype) |
+| `EXECUTORSTYLE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `ACTION` | UInt8 |  | [TimecodeSlotPoolAction](MA3-Enums#timecodeslotpoolaction) |
+
 ## TimecodeSlotPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## TimecodeSlots
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [TCSlot](MA3-Properties#tcslot).
 
 ## TimecodeStatuses
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## TimecodeWindowSettings
 
@@ -17888,11 +18765,11 @@ No properties beyond the common ones.
 
 ## TimecodeWindowSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## TimecodeWindowSharedContainer
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [TimecodeWindowSharedData](MA3-Properties#timecodewindowshareddata).
 
 ## TimecodeWindowSharedData
 
@@ -17948,7 +18825,7 @@ No properties beyond the common ones.
 
 ## TimeLogBuffer
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Timer
 
@@ -17983,9 +18860,40 @@ No properties beyond the common ones.
 | `USER` | String | yes |  |
 | `TRIGGER` | String | yes |  |
 
+## TimerPoolSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `SHOWEMPTY` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLOR` | RGBA8 |  |  |
+| `EMPTYCOLOR` | RGBA8 |  |  |
+| `FORNONECOLOR` | RGBA8 |  |  |
+| `FORSOMECOLOR` | RGBA8 |  |  |
+| `FORALLCOLOR` | RGBA8 |  |  |
+| `SHOWBOTTOMMENU` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `RIGHTCLICKTOEDIT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `OBJECTACTIONENABLED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLUMNSCOUNT` | UInt32 |  | [DefinedPoolColumns](MA3-Enums#definedpoolcolumns) |
+| `DATAPOOL` | Handle |  |  |
+| `POOLTYPE` | UInt8 |  | [Pooltype](MA3-Enums#pooltype) |
+| `EXECUTORSTYLE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `TIMERACTION` | UInt8 |  | [TimerAction](MA3-Enums#timeraction) |
+
 ## TimerPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Timers
 
@@ -17995,15 +18903,15 @@ No properties beyond the common ones.
 
 ## Timezone
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Timezones
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Timezone](MA3-Properties#timezone).
 
 ## Touch
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## TouchDevices
 
@@ -18013,6 +18921,26 @@ No properties beyond the common ones.
 | `NOTIFYDEVICES` | Bool |  | [YesNo](MA3-Enums#yesno) |
 | `NOTIFYREMOTE` | Bool |  | [YesNo](MA3-Enums#yesno) |
 | `FILTERRULES` | Custom | yes |  |
+
+## Track
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `TARGET` | Handle |  |  |
+| `PLAY` | UInt64 |  | [ECPlay](MA3-Enums#ecplay) |
+| `REC` | UInt64 |  | [ECRec](MA3-Enums#ecrec) |
+
+## TrackGroup
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `PLAY` | UInt64 |  | [ECPlay](MA3-Enums#ecplay) |
+| `REC` | UInt64 |  | [ECRec](MA3-Enums#ecrec) |
 
 ## TrackSheetGridColumnConfiguration
 
@@ -18039,7 +18967,7 @@ No properties beyond the common ones.
 
 ## UIChannels
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [UIChannel](MA3-Properties#uichannel).
 
 ## UIGridBoundUIControls
 
@@ -19306,11 +20234,11 @@ No properties beyond the common ones.
 
 ## UserProfiles
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [UserProfile](MA3-Properties#userprofile).
 
 ## Users
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [User](MA3-Properties#user).
 
 ## ValueRadioControl
 
@@ -19502,11 +20430,42 @@ No properties beyond the common ones.
 
 ## Variables
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
+
+## VideoPoolSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `SHOWEMPTY` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLOR` | RGBA8 |  |  |
+| `EMPTYCOLOR` | RGBA8 |  |  |
+| `FORNONECOLOR` | RGBA8 |  |  |
+| `FORSOMECOLOR` | RGBA8 |  |  |
+| `FORALLCOLOR` | RGBA8 |  |  |
+| `SHOWBOTTOMMENU` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `RIGHTCLICKTOEDIT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `OBJECTACTIONENABLED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLUMNSCOUNT` | UInt32 |  | [DefinedPoolColumns](MA3-Enums#definedpoolcolumns) |
+| `DATAPOOL` | Handle |  |  |
+| `POOLTYPE` | UInt8 |  | [Pooltype](MA3-Enums#pooltype) |
+| `EXECUTORSTYLE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `ACTION` | UInt8 |  | [VideoPoolAction](MA3-Enums#videopoolaction) |
 
 ## VideoPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Videos
 
@@ -19661,7 +20620,7 @@ No properties beyond the common ones.
 
 ## View3DSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## ViewBar
 
@@ -19961,11 +20920,11 @@ No properties beyond the common ones.
 
 ## ViewButtonScreen
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [ViewButton](MA3-Properties#viewbutton).
 
 ## ViewButtonScreens
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [ViewButtonScreen](MA3-Properties#viewbuttonscreen).
 
 ## Views
 
@@ -20019,7 +20978,7 @@ No properties beyond the common ones.
 
 ## VirtualKeys
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [VirtualKey](MA3-Properties#virtualkey).
 
 ## VKValue
 
@@ -20049,7 +21008,7 @@ No properties beyond the common ones.
 
 ## WebServer
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Wheel
 
@@ -20059,11 +21018,58 @@ No properties beyond the common ones.
 
 ## Wheels
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones. Its children are: [Wheel](MA3-Properties#wheel).
+
+## WindowAgendaSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `TRANSPOSED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `ADJUSTCOLUMNS` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `NOFIXEDCOLUMNS` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `MERGECELLS` | UInt32 |  | [SheetSettingsMergeMode](MA3-Enums#sheetsettingsmergemode) |
+| `FORCEEXPANDED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `REMEMBERSORTING` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `ROWHEIGHTFACTOR` | Float |  |  |
+| `COLUMNSCOUNT` | UInt32 |  |  |
+| `CONTENTFILTERTYPE` | String |  |  |
+| `GRIDCOLUMNCONFIGURATIONTYPE` | String | yes |  |
+| `SELECTEDCOLUMNCONFIGURATION` | Handle |  |  |
+| `SETALLVISIBLE` | Method |  |  |
+| `SETALLINVISIBLE` | Method |  |  |
+| `RESETCOLUMNORDER` | Method |  |  |
+| `VIEWMODE` | UInt8 |  | [AgendaViewMode](MA3-Enums#agendaviewmode) |
+| `STARTOFWEEK` | Int8 |  | [WeekDay](MA3-Enums#weekday) |
+| `SETUP` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FILTERGRID` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TOOL` | UInt8 |  | [AgendaTool](MA3-Enums#agendatool) |
+| `VISIBLEDATE` | Custom | yes |  |
+| `TOOLACTION` | String | yes |  |
+| `SELECTEDAGENDA` | Handle |  |  |
+| `SELECTEDDAY` | Custom | yes |  |
+| `AGENDASELECTED` | Bool |  |  |
+| `DAYSELECTED` | Bool |  |  |
+| `JUMPTOTODAY` | Action |  |  |
+| `JUMPTOPREVIOUS` | Action |  |  |
+| `JUMPTONEXT` | Action |  |  |
+| `RESETSELECTEDAGENDA` | Action |  |  |
+| `RESETSELECTEDDAY` | Action |  |  |
 
 ## WindowAgendaSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## WindowAppearance
 
@@ -20104,7 +21110,7 @@ No properties beyond the common ones.
 
 ## WindowInfoSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## WindowPhaserEditorSettings
 
@@ -20158,7 +21164,7 @@ No properties beyond the common ones.
 
 ## WindowPhaserEditorSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## WindowScrollPositions
 
@@ -20167,9 +21173,26 @@ No properties beyond the common ones.
 | `SCROLLH` | Custom |  |  |
 | `SCROLLV` | Custom |  |  |
 
+## WindowSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+
 ## WindowSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## WindowTrackpadSettings
 
@@ -20311,9 +21334,40 @@ No properties beyond the common ones.
 | `SELECTION` | UInt8 |  | [StrictNormalMode](MA3-Enums#strictnormalmode) |
 | `HASACTIVEATTRIBUTEFILTER` | Bool | yes | [YesNo](MA3-Enums#yesno) |
 
+## WorldPoolSettings
+
+| Property | Type | Read-only | Values |
+|---|---|:-:|---|
+| `GUID` | Custom |  |  |
+| `SCRIBBLE` | Handle |  |  |
+| `APPEARANCE` | Handle |  |  |
+| `TAGS` | Custom |  |  |
+| `PREVIEWCOPY` | Handle | yes |  |
+| `PREFERENCEHANDLE` | Handle |  |  |
+| `FONTSIZE` | UInt8 |  | [FontSizes](MA3-Enums#fontsizes) |
+| `SHOWTITLEBAR` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `FOLLOWPREVIEW` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `VISIBLETITLEBUTTONS` | Custom |  |  |
+| `REQUESTDEFAULTTITLEBUTTONS` | UInt8 |  | [YesNo](MA3-Enums#yesno) |
+| `TITLEBUTTONMASK` | String |  |  |
+| `SHOWEMPTY` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLOR` | RGBA8 |  |  |
+| `EMPTYCOLOR` | RGBA8 |  |  |
+| `FORNONECOLOR` | RGBA8 |  |  |
+| `FORSOMECOLOR` | RGBA8 |  |  |
+| `FORALLCOLOR` | RGBA8 |  |  |
+| `SHOWBOTTOMMENU` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `RIGHTCLICKTOEDIT` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `OBJECTACTIONENABLED` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `POOLCOLUMNSCOUNT` | UInt32 |  | [DefinedPoolColumns](MA3-Enums#definedpoolcolumns) |
+| `DATAPOOL` | Handle |  |  |
+| `POOLTYPE` | UInt8 |  | [Pooltype](MA3-Enums#pooltype) |
+| `EXECUTORSTYLE` | UInt32 |  | [YesNo](MA3-Enums#yesno) |
+| `ACTION` | UInt8 |  | [WorldAction](MA3-Enums#worldaction) |
+
 ## WorldPoolSettingsCollect
 
-No properties beyond the common ones.
+Container with no properties of its own beyond the common ones.
 
 ## Worlds
 
