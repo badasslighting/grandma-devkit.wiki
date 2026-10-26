@@ -121,7 +121,7 @@ UserProfiles 39 > UserProfile n
 
 ## grandMA3 object tree
 
-Captured live from grandMA3 onPC 2.5.1.0 on a fresh show, using Lua: `Root()` is the top object, `Root()[n]` is child number n, and `Addr()` gives the same path as dotted numbers (`Root()[14][14]` is `14.14`, the DataPools). Each object has `:Count()`, `:GetClass()` and `.name`. Slots can be empty, so `h[i]` may return nil: skip nil children when looping, as indices have gaps.
+Captured live from grandMA3 onPC 2.5.x on a fresh show, using Lua: `Root()` is the top object, `Root()[n]` is child number n, and `Addr()` gives the same path as dotted numbers (`Root()[14][14]` is `14.14`, the DataPools). Each object has `:Count()`, `:GetClass()` and `.name`. Slots can be empty, so `h[i]` may return nil: skip nil children when looping, as indices have gaps.
 
 The tree is 16 levels deep. Every branch was crawled to the end (33,000+ objects, mostly UI definitions, menus, colours and the 524,288-address DMX table). Pools are not listed item by item: the last number in a pool address is the pool item number, and the counts below are slot capacities, not how many items exist.
 

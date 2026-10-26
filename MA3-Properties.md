@@ -1,6 +1,6 @@
 # grandMA3 object properties
 
-Properties of every object class in the grandMA3 object tree (onPC 2.5.1), as listed by `PropertyName(i)` in Lua. Read one with `obj:Get("Name")`, set one with `Set <object> Property "Name" "Value"`. A property with an enum accepts the options on [MA3-Enums](MA3-Enums). See [Home](Home) for where each class sits in the tree.
+Properties of every object class in the grandMA3 object tree (onPC 2.5.x), as listed by `PropertyName(i)` in Lua. Read one with `obj:Get("Name")`, set one with `Set <object> Property "Name" "Value"`. A property with an enum accepts the options on [MA3-Enums](MA3-Enums). See [Home](Home) for where each class sits in the tree.
 
 ## Common to nearly every class
 
