@@ -1,807 +1,642 @@
 # grandMA2 object properties
 
-Properties by node name, as printed by `list` in telnet (`Name=value`). Type is the kind of value seen across all instances; values are shown only for small option sets. The console does not list the accepted options for MA2 properties.
-
-## ACNData
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Valid` | Yes/No |  |
-| `Requested` | Yes/No |  |
-| `Mode` | text |  |
-| `DestinationIP` | text |  |
-| `LocalStart` | number |  |
-| `Amount` | number |  |
-| `sACNUniverse` | number |  |
-| `Priority` | number |  |
-| `Protocol` | text |  |
-| `TTL` | number |  |
-| `Delay(ms)` | number |  |
-| `Info` | text |  |
-
-## AnalogRemotes
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Enabled` | On/Off |  |
-| `CLI` | On/Off |  |
-
-## Art-Net
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `OutActive` | On/Off |  |
-| `InActive` | On/Off |  |
-| `MaxUnicast` | number |  |
-| `Info` | text |  |
-
-## ArtnetData
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Valid` | Yes/No |  |
-| `Requested` | Yes/No |  |
-| `Mode` | text |  |
-| `DestinationIP` | text |  |
-| `LocalStart` | number |  |
-| `Amount` | number |  |
-| `Network` | number |  |
-| `Subnet` | number |  |
-| `Universe` | number |  |
-| `Delay(ms)` | number |  |
-| `Info` | text |  |
-
-## AutocreateSettings
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `AmountHue` | number |  |
-| `AmountSaturation` | number |  |
-| `Use` | text |  |
-| `DimmerIncrement` | number |  |
-| `Sortby` | text |  |
-
-## Camera
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `No.` | number |  |
-| `Name` | text |  |
-| `X` | number |  |
-| `Y` | number |  |
-| `Z` | number |  |
-| `Rot.X` | number |  |
-| `Rot.Y` | number |  |
-| `Rot.Z` | number |  |
-| `FOV` | number |  |
-| `StepThrough` | Yes/No |  |
-| `Fixture` | text |  |
-| `Info` | text |  |
-
-## Cameras
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `SelectedCamera` | text |  |
-
-## ChannelPages
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Name` | text |  |
-
-## Circle
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `RadiusStart` | number |  |
-| `RadiusEnd` | number |  |
-| `AngleStart` | number |  |
-| `AngleEnd` | number |  |
-| `Plane` | text |  |
-| `Relative` | Yes/No |  |
-
-## CITPNetConfig
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Enabled` | text |  |
-
-## ColorDialog
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `LivePreview` | On/Off |  |
-| `LinkedEncoders` | text |  |
-| `PreferableEngine` | text |  |
-| `ActivePage` | text |  |
-| `SwatchBookViewmode` | text |  |
-| `SwatchBookSortmode` | text |  |
-| `HideLabels` | On/Off |  |
-
-## CommandAtSettings
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `PreferableEngine` | text |  |
-
-## CuelistDefaults
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Fade` | number |  |
-| `OutFade` | text |  |
-| `Delay` | number |  |
-| `OutDelay` | text |  |
-| `SnapPercent` | text |  |
-| `CmdDelay` | number |  |
-| `Trig` | text |  |
-| `TrigTime` | number |  |
-
-## Display
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Font` | text |  |
-| `Readout` | text | `Natural` |
-| `Namefield` | On/Off |  |
-| `ChannelID` | On/Off |  |
-| `FixtureID` | On/Off |  |
-
-## DMXPorts
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Type` | text | `Command` |
-| `XLRA` | text |  |
-| `XLRB` | text |  |
-| `XLRC` | text |  |
-| `XLRD` | text |  |
-
-## DMXRemotes
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Enabled` | On/Off |  |
-| `CLI` | On/Off |  |
-
-## FadePath
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Name` | text |  |
-| `Info` | text |  |
-
-## FadePaths
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Name` | text |  |
-| `Info` | text |  |
-
-## Filter
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `No.` | number |  |
-| `Name` | text |  |
-| `Info` | text |  |
-
-## Form
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `No.` | number |  |
-| `Name` | text |  |
-| `Info` | text |  |
-
-## Gel
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `No.` | number |  |
-| `Name` | text |  |
-| `Key` | number |  |
-| `Color` | text |  |
-
-## GelPool
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `No.` | number |  |
-| `Name` | text |  |
-
-## Global
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Agenda` | text |  |
-| `Wysiwyg` | On/Off |  |
-| `ForceLogin` | On/Off |  |
-| `RDM` | On/Off |  |
-| `Remotes` | text |  |
-| `Telnet` | text |  |
-| `SelectedTimecodeSlot` | number |  |
-
-## Gma3Settings
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `AdditionalMacroButtons` | On/Off |  |
-| `OffsetofMacroButtons` | text |  |
-| `MacroButtonsfollowSurface` | On/Off |  |
-| `FaderBacklight` | On/Off |  |
-| `EncoderBacklight` | On/Off |  |
-| `MissingXkeys` | text |  |
-| `MissingXkeysinDialogs` | text |  |
-| `PlaybackFunctionKeys` | On/Off |  |
-
-## HwActivateSettings
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Blackout` | On/Off |  |
-| `Solo` | On/Off |  |
-| `Highlight` | On/Off |  |
-| `GrandMaster` | text |  |
-| `Blind` | text |  |
-
-## Item3D
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `ID` | number |  |
-| `Name` | text |  |
-| `ScaleX` | number |  |
-| `ScaleY` | number |  |
-| `ScaleZ` | text |  |
-| `Visiblein3D` | Yes/No |  |
-| `Sunshade` | On/Off |  |
-| `FollowTarget` | On/Off |  |
-| `Model` | text |  |
-
-## Kinet1
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `OutActive` | On/Off |  |
-| `InActive` | On/Off |  |
-| `Info` | text |  |
-
-## KinetData
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Valid` | Yes/No |  |
-| `LocalStart` | number |  |
-| `Amount` | number |  |
-| `ExternStart` | number |  |
-| `IPAddress` | text |  |
-| `Info` | text |  |
-
-## LayoutDefaults
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `GridX` | number |  |
-| `GridY` | number |  |
-| `SnapGridX` | number |  |
-| `SnapGridY` | number |  |
-| `SnapAlways` | Yes/No |  |
-| `Background` | text |  |
-| `Marker` | Yes/No |  |
-| `FastCall` | Yes/No |  |
-| `PoolPlayback` | text |  |
-| `Doubletapmode` | On/Off |  |
-| `CueColors` | On/Off |  |
-| `ZoomBarvisible` | On/Off |  |
-| `ZoomEncoder` | On/Off |  |
-| `SelectLayer` | text |  |
-| `SymbolsFeatures` | text |  |
-| `Rulersvisible` | On/Off |  |
-| `EditMode` | text |  |
-
-## LayoutElementDefaults
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `SizeX` | number |  |
-| `SizeY` | number |  |
-| `FontSize` | text | `Default`, `Small` |
-| `ShowID` | On/Off |  |
-| `ShowName` | On/Off |  |
-| `ShowType` | On/Off |  |
-| `BackgroundColor` | text | `On` |
-| `BorderColor` | text |  |
-| `TextColor` | text |  |
-| `Symbol` | text | `Small` |
-| `ShowDimmerBar` | On/Off |  |
-| `ShowDimmerValue` | On/Off |  |
-| `ImageSize` | text |  |
-| `Visualization` | text | `Filled         On`, `Pool icon` |
-
-## Local
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `DefaultLanguage` | text |  |
-| `NetworkDMXifAlone` | On/Off |  |
-| `ShowReleaseNotesonStart` | On/Off |  |
-| `ExecCLI` | text |  |
-| `IntensityBtnBackground` | number |  |
-| `IntensityBtnHighlight` | number |  |
-| `IntensityExecLED` | number |  |
-| `IntensityDeskLamp` | number |  |
-| `Intensity9Inch` | number |  |
-| `Intensity15Inch` | number |  |
-| `DesklockBackground` | text |  |
-
-## MAtricks
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `No.` | number |  |
-| `Name` | text |  |
-| `Info` | text |  |
-
-## Matrix2D
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `HorizontalInterval` | number |  |
-| `VerticalInterval` | number |  |
-| `Columns` | number |  |
-| `Rows` | number |  |
-| `Plane` | text |  |
-| `HorizontalDirection` | text |  |
-| `VerticalDirection` | text |  |
-| `MatrixDirection` | text |  |
-| `Relative` | Yes/No |  |
-
-## MidiConfig
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `ChannelMIDIIn` | number |  |
-| `ChannelMIDIOut` | number |  |
-| `MIDIThru` | Yes/No |  |
-| `MSCInDevice` | number |  |
-| `MSCInGroup` | number |  |
-| `MSCInPort` | number |  |
-| `MSCInMode` | text |  |
-| `MSCInExec` | text |  |
-| `MSCInCommand` | text |  |
-| `MSCOutDevice` | number |  |
-| `MSCOutGroup` | number |  |
-| `MSCOutPort` | number |  |
-| `MSCOutMode` | text |  |
-| `MSCOutExec` | text |  |
-| `MSCOutCommand` | text |  |
-| `SendTimecode` | Yes/No |  |
-| `Sendto` | text |  |
-
-## MidiRemotes
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Enabled` | On/Off |  |
-| `CLI` | On/Off |  |
-
-## Model
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Name` | text |  |
-| `Materials` | number |  |
-| `Used` | number |  |
-| `ModelKey` | text |  |
-| `Manufacturer` | text |  |
-| `DeviceName` | text |  |
-| `DeviceClass` | text |  |
-| `Author` | text |  |
-
-## Move
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Value` | number |  |
-| `AlignMode` | text |  |
-| `Axis` | text |  |
-| `Relative` | Yes/No |  |
-
-## OnPC
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `IP` | text |  |
-| `Hostname` | text |  |
-| `MIDITC` | text |  |
-| `SMPTETC` | text |  |
-| `Version` | text |  |
-| `MemoryComplete/Free` | text |  |
-| `x64` | Yes/No |  |
-| `AnalogOffset` | number |  |
-| `MIDIOffset` | number |  |
-| `LinkSpeed` | number |  |
-| `BridgeMode` | On/Off |  |
-| `BridgeIp` | text |  |
-
-## Oops
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `General` | On/Off |  |
-| `Views` | On/Off |  |
-| `Prog` | On/Off |  |
-
-## Page
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `No.` | number |  |
-| `Name` | text |  |
-| `Info` | text |  |
-
-## PagePool
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `No.` | number |  |
-| `Name` | text |  |
-
-## Pathport
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Active` | On/Off |  |
-| `LocalStart` | number |  |
-| `Amount` | number |  |
-| `ExternStart` | number |  |
-| `TTL` | number |  |
-| `Info` | number |  |
-
-## Plugin
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `No.` | number |  |
-| `Name` | text |  |
-| `ExecuteOnLoad` | Yes/No |  |
-| `Info` | text |  |
-
-## PresetDefaults
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `KeepActive` | On/Off |  |
-| `Filter` | On/Off |  |
-| `Mode` | text |  |
-| `Embedded` | On/Off |  |
-
-## RunningPlaybacksDialog
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `OffMode` | On/Off |  |
-| `OnlyMyPlaybacks` | On/Off |  |
-| `OnlyPreviewPlaybacks` | On/Off |  |
-| `LinkEncoders` | On/Off |  |
-| `ShowInfo` | On/Off |  |
-| `Font` | text |  |
-
-## sACN
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `OutActive` | On/Off |  |
-| `InActive` | On/Off |  |
-| `Info` | text |  |
-
-## Show
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Off` | text |  |
-| `GoBack` | text |  |
-| `Goto` | text |  |
-| `GoFast` | text |  |
-| `MIBDelay` | text |  |
-| `MIBFade` | text |  |
-| `Startup` | number |  |
-| `XfadeReload` | On/Off |  |
-| `TimecodeRecordSingleUser` | On/Off |  |
-| `KillwithOffTime` | On/Off |  |
-
-## Showfile
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Date` | number |  |
-| `Info` | number |  |
-
-## Shownet
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Active` | On/Off |  |
-| `LocalStart` | number |  |
-| `Amount` | number |  |
-| `ExternStart` | number |  |
-| `Priority` | number |  |
-| `Info` | number |  |
-
-## StageMarkerFolder
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `ID` | number |  |
-| `Name` | text |  |
-| `ScaleX` | number |  |
-| `ScaleY` | number |  |
-| `ScaleZ` | text |  |
-| `Visiblein3D` | Yes/No |  |
-| `Sunshade` | On/Off |  |
-| `FollowTarget` | On/Off |  |
-| `Model` | number |  |
-
-## StageViewSettings
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Zoffset` | text |  |
-
-## Stations
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Name` | text |  |
-| `XLRA` | text |  |
-| `XLRB` | text |  |
-| `XLRC` | text |  |
-| `XLRD` | text |  |
-| `XLRE` | text |  |
-| `XLRF` | text |  |
-| `XLRG` | text | `Off` |
-| `XLRH` | text |  |
-| `XLRIn` | text |  |
-
-## StatusPopupUserSettings
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Name` | text |  |
-| `Category` | text | `CITP`, `Chat`, `Net`, `Power`, `RDM`, `Show` |
-| `Status` | Yes/No |  |
-| `Popup` | Yes/No |  |
-
-## StoreDefaults
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `StoreFilter` | text |  |
-| `StoreSource` | text |  |
-| `CueOnly` | text |  |
-| `PositionMode` | text |  |
-
-## StoreSettings
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `StoreFilter` | text |  |
-| `StoreSource` | text |  |
-| `CueOnly` | text |  |
-| `PositionMode` | text |  |
-
-## SubForm
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `No.` | number |  |
-| `Name` | text |  |
-| `Color` | text |  |
-
-## SubFormPoint
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `No.` | number |  |
-| `X` | number |  |
-| `Y` | number |  |
-| `Mode` | text |  |
-
-## Surface
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `No.` | number |  |
-| `Name` | text |  |
-| `FaderConfig.CMDWing` | text |  |
-| `FaderConfig.FaderWing1` | text |  |
-| `FaderConfig.FaderWing2` | text |  |
-| `FaderConfig.Wing2` | text |  |
-| `FaderConfig.Wing3` | text |  |
-| `FaderConfig.Wing4` | text |  |
-| `DisablePageBtnsWing1` | Yes/No |  |
-| `DisablePageBtnsWing2` | Yes/No |  |
-| `DisablePageBtnsWing3` | Yes/No |  |
-| `DisablePageBtnsWing4` | Yes/No |  |
-| `ScreenConfig.ExtMon1` | number |  |
-| `ScreenConfig.ExtMon2` | number |  |
-| `XPos.Console` | number |  |
-| `YPos.Console` | number |  |
-| `XPos.Wing1` | number |  |
-| `XPos.Wing2` | number |  |
-| `XPos.Wing3` | number |  |
-| `XPos.Wing4` | number |  |
-| `YPos.Wing1` | number |  |
-| `YPos.Wing2` | number |  |
-| `YPos.Wing3` | number |  |
-| `YPos.Wing4` | number |  |
-| `XPos.ExtMon1` | number |  |
-| `YPos.ExtMon1` | number |  |
-| `XPos.ExtMon2` | number |  |
-| `YPos.ExtMon2` | number |  |
-
-## TimeConfig
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Hour` | number |  |
-| `Minute` | number |  |
-| `Second` | number |  |
-| `Day` | number |  |
-| `Month` | number |  |
-| `Year` | number |  |
-| `Timezone` | number |  |
-| `Longitude` | number |  |
-| `Latitude` | number |  |
-| `RegardDaylightSaving` | On/Off |  |
-| `StartDay` | number |  |
-| `StartMonth` | number |  |
-| `EndDay` | number |  |
-| `EndMonth` | number |  |
-| `ShiftForwardAt` | text |  |
-| `ShiftBackwardAt` | text |  |
-| `GPS` | On/Off |  |
-| `NTPServerIP` | text |  |
-
-## Timer
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `No.` | number |  |
-| `Name` | text |  |
-| `TimerMode` | text |  |
-| `WhenRestarting` | text |  |
-| `TimeUnit` | text |  |
-| `ExecTrigger` | text |  |
-| `AlertType` | text |  |
-| `AlertRange` | text |  |
-| `CountdownTime` | number |  |
-| `AlertDuration` | text |  |
-| `AlertCommand` | text |  |
-| `AlertText` | text |  |
-| `Info` | text |  |
-
-## TrackingSystems
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Enabled` | Yes/No |  |
-
-## Universe
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `No.` | number |  |
-| `Name` | text |  |
-| `DMXInMerge` | text |  |
-| `DMXPMDefaults` | text |  |
-| `RDM` | On/Off |  |
-| `RDMDevices` | number |  |
-| `Requested` | On/Off |  |
-| `Granted` | Yes/No |  |
-| `Info` | text |  |
-
-## UserImage
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `No.` | number |  |
-| `Name` | text |  |
-| `Width` | number |  |
-| `Height` | number |  |
-| `Bytes` | number |  |
-| `Info` | text |  |
-
-## UserProfile
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `No.` | number |  |
-| `Name` | text |  |
-| `Used` | number |  |
-| `LoggedIn` | number |  |
-| `World` | text |  |
-| `Info` | text |  |
-
-## UserSettings
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `MessageBoxonallscreens` | On/Off |  |
-| `DefaultMixColorReadout` | text |  |
-| `SpeedMode` | text |  |
-| `TrackballFunction` | text |  |
-| `TrackballResolution` | text |  |
-| `TrackballRotation` | number |  |
-| `DimmerWheelMode` | text |  |
-| `DimmerWheelResolution` | text |  |
-| `ChannelPageWidth` | text |  |
-| `DynamicChannelPageShowsOnlySelected` | On/Off |  |
-| `AtNormalPercent` | number |  |
-| `SingleDigitValue` | text |  |
-| `SpecialFaderButtons` | On/Off |  |
-| `DisableViewButtonandViewCLI` | On/Off |  |
-| `PatchColumnReadoutisabsoluteDMXaddress` | On/Off |  |
-| `XKeysalwaysforExec` | On/Off |  |
-| `3DItemsUnits` | text |  |
-| `CurrentChannelPage` | number |  |
-| `CurrentFaderPage` | number |  |
-| `CurrentButtonPage` | number |  |
-| `EncoderLink` | text |  |
-| `ProgrammerColors` | text |  |
-
-## VideoCompositionAniParam
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Time` | number |  |
-| `PosX` | number |  |
-| `PosY` | number |  |
-| `Color` | text |  |
-| `Flags` | number |  |
-| `PosX_Scale` | number |  |
-| `PosX_Attribute` | text |  |
-| `PosX_Method` | text |  |
-| `PosY_Scale` | number |  |
-| `PosY_Attribute` | text |  |
-| `PosY_Method` | text |  |
-| `Time_Scale` | number |  |
-| `Time_Attribute` | text |  |
-| `Time_Method` | text |  |
-
-## VideoCompositionContainer
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Name` | text |  |
-
-## VideoCompositionText
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `Name` | text |  |
-| `Text` | text |  |
-| `PosX` | number |  |
-| `PosY` | number |  |
-| `Color` | text |  |
-| `Loop` | text |  |
-
-## View
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `No.` | number |  |
-| `Name` | text |  |
-| `Screen` | number |  |
-| `Info` | text |  |
-
-## World
-
-| Property | Value seen | Options seen |
-|---|---|---|
-| `No.` | number |  |
-| `Name` | text |  |
-| `Info` | text |  |
-
+Properties of every grandMA2 object class in the object tree, keyed by the console class (the name the console reports, such as `TIMECONFIG`) with the name the object tree shows beside it. Names and value shapes were read from grandMA2 onPC 3.9 through the Lua property API (`gma.show.property`); shape is the kind of value seen (number, text, On/Off, Yes/No). No values from any particular station are listed. Classes with no properties are containers, listed at the end.
+
+## 3D_ITEM (Item3D)
+
+| Property | Value |
+|---|---|
+| `ID` | text |
+| `Name` | text |
+| `Pos. X` | number |
+| `Pos. Y` | number |
+| `Pos. Z` | number |
+| `Scale X` | number |
+| `Scale Y` | number |
+| `Scale Z` | number |
+| `Rot. X` | number |
+| `Rot. Y` | number |
+| `Rot. Z` | number |
+| `Visible in 3D` | Yes/No |
+| `Sunshade` | On/Off |
+| `Follow Target` | On/Off |
+| `Model` | text |
+
+## 3D_MODEL (Model)
+
+| Property | Value |
+|---|---|
+| `Name` | text |
+| `Materials` | number |
+| `Used` | number |
+| `Model Key` | text |
+| `Manufacturer` | text |
+| `Device Name` | text |
+| `Device Class` | text |
+| `Author` | text |
+
+## 3D_STAGE_MARKER_FOLDER (StageMarkerFolder)
+
+| Property | Value |
+|---|---|
+| `ID` | text |
+| `Name` | text |
+| `Pos. X` | number |
+| `Pos. Y` | number |
+| `Pos. Z` | number |
+| `Scale X` | number |
+| `Scale Y` | number |
+| `Scale Z` | number |
+| `Rot. X` | number |
+| `Rot. Y` | number |
+| `Rot. Z` | number |
+| `Visible in 3D` | Yes/No |
+| `Sunshade` | On/Off |
+| `Follow Target` | text |
+| `Model` | text |
+
+## CITP_NETWORK_CONFIG (CITPNetConfig)
+
+| Property | Value |
+|---|---|
+| `Enabled` | text |
+
+## DATA_ACN (ACNData)
+
+| Property | Value |
+|---|---|
+| `Valid` | Yes/No |
+| `Requested` | Yes/No |
+| `Mode` | text |
+| `Destination IP` | text |
+| `LocalStart` | number |
+| `Amount` | number |
+| `sACN Universe` | number |
+| `Priority` | number |
+| `Protocol` | text |
+| `TTL` | number |
+| `Delay (ms)` | number |
+| `Info` | text |
+
+## DATA_ARTNET (ArtnetData)
+
+| Property | Value |
+|---|---|
+| `Valid` | Yes/No |
+| `Requested` | Yes/No |
+| `Mode` | text |
+| `Destination IP` | text |
+| `LocalStart` | number |
+| `Amount` | number |
+| `Network` | number |
+| `Subnet` | number |
+| `Universe` | number |
+| `Delay (ms)` | number |
+| `Info` | text |
+
+## DATA_KINET (KinetData)
+
+| Property | Value |
+|---|---|
+| `Valid` | Yes/No |
+| `LocalStart` | number |
+| `Amount` | number |
+| `ExternStart` | number |
+| `IP Address` | text |
+| `Info` | text |
+
+## DMX_CHANNEL
+
+| Property | Value |
+|---|---|
+| `Addr` | text |
+| `Fixture` | text |
+| `Fix Id` | text |
+| `Cha Id` | text |
+| `Attrib` | text |
+| `Type` | text |
+| `DMX Profile` | text |
+| `Test output` | text |
+
+## DMX_UNIVERSE (Universe)
+
+| Property | Value |
+|---|---|
+| `No.` | number |
+| `Name` | text |
+| `DMX In Merge` | text |
+| `DMX PM Defaults` | text |
+| `RDM` | On/Off |
+| `RDM Devices` | number |
+| `Requested` | On/Off |
+| `Granted` | Yes/No |
+| `Info` | text |
+
+## EFFECT_POOL (EffectsPool)
+
+| Property | Value |
+|---|---|
+| `Name` | text |
+
+## EXEC
+
+| Property | Value |
+|---|---|
+| `No.` | text |
+| `Name` | text |
+
+## FADE_PATH (FadePath)
+
+| Property | Value |
+|---|---|
+| `Name` | text |
+| `Info` | text |
+
+## FILTER (Filter, World)
+
+| Property | Value |
+|---|---|
+| `No.` | number |
+| `Name` | text |
+| `Included Preset Types` | text |
+| `Info` | text |
+
+## FORM (Form)
+
+| Property | Value |
+|---|---|
+| `No.` | number |
+| `Name` | text |
+| `Info` | text |
+
+## GEL (Gel)
+
+| Property | Value |
+|---|---|
+| `No.` | number |
+| `Name` | text |
+| `Key` | number |
+| `Color` | text |
+
+## GEL_POOL (GelPool)
+
+| Property | Value |
+|---|---|
+| `No.` | number |
+| `Name` | text |
+
+## GLOBAL_SETTINGS (Global)
+
+| Property | Value |
+|---|---|
+| `Agenda` | text |
+| `Wysiwyg` | text |
+| `Force Login` | text |
+| `RDM` | text |
+| `Remotes` | text |
+| `Telnet` | text |
+| `MA-Net2 TTL` | number |
+| `MA-Net2 DSCP` | text |
+| `Selected Timecode Slot` | number |
+
+## GROUP_POOL (GroupPool)
+
+| Property | Value |
+|---|---|
+| `Name` | text |
+
+## LOCAL_SETTINGS (Local)
+
+| Property | Value |
+|---|---|
+| `Default Language` | text |
+| `Network DMX if Alone` | On/Off |
+| `Show Release Notes on Start` | text |
+| `Flashing error LED, on wrong Faderposition` | On/Off |
+| `Exec CLI` | On/Off |
+| `Default Go, Goback, Pause CLI` | text |
+| `Intensity Btn Background` | number |
+| `Intensity Btn Highlight` | number |
+| `Intensity Exec LED` | number |
+| `Intensity Desk Lamp` | number |
+| `Intensity 9 Inch` | number |
+| `Intensity 15 Inch` | number |
+| `Enable Touch1` | On/Off |
+| `Enable Touch2` | On/Off |
+| `Enable Touch3` | On/Off |
+| `Enable Touch4` | On/Off |
+| `Mouse Follows Touch` | text |
+| `Desklock Background` | text |
+
+## LUA_PLUGIN (Plugin)
+
+| Property | Value |
+|---|---|
+| `No.` | number |
+| `Name` | text |
+| `ExecuteOnLoad` | text |
+| `Info` | text |
+
+## MACRO_POOL (MacroPool)
+
+| Property | Value |
+|---|---|
+| `Name` | text |
+
+## MASTER (SpecialMaster)
+
+| Property | Value |
+|---|---|
+| `Name` | text |
+| `Value` | text |
+| `Info` | text |
+
+## MASTER_COLLECT (Masters)
+
+| Property | Value |
+|---|---|
+| `Name` | text |
+
+## MIDICONFIG (MidiConfig)
+
+| Property | Value |
+|---|---|
+| `Channel MIDI In` | number |
+| `Channel MIDI Out` | number |
+| `MIDI Thru` | text |
+| `MSC In Device` | number |
+| `MSC In Group` | number |
+| `MSC In Port` | number |
+| `MSC In Mode` | text |
+| `MSC In Exec` | text |
+| `MSC In Command` | text |
+| `MSC Out Device` | number |
+| `MSC Out Group` | number |
+| `MSC Out Port` | number |
+| `MSC Out Mode` | text |
+| `MSC Out Exec` | text |
+| `MSC Out Command` | text |
+| `Send Timecode` | text |
+| `Send to` | text |
+
+## PAGE (Page)
+
+| Property | Value |
+|---|---|
+| `No.` | number |
+| `Name` | text |
+| `Info` | text |
+
+## PAGE_POOL (ChannelPages, PagePool)
+
+| Property | Value |
+|---|---|
+| `No.` | text |
+| `Name` | text |
+
+## PRESET_POOL_COLLECT (PresetPools)
+
+| Property | Value |
+|---|---|
+| `Name` | text |
+
+## PROTOCOL_ACN (sACN)
+
+| Property | Value |
+|---|---|
+| `OutActive` | text |
+| `InActive` | text |
+| `Info` | text |
+
+## PROTOCOL_ARTNET (Art-Net)
+
+| Property | Value |
+|---|---|
+| `OutActive` | text |
+| `InActive` | text |
+| `MaxUnicast` | number |
+| `Info` | text |
+
+## PROTOCOL_ETC
+
+| Property | Value |
+|---|---|
+| `Active` | text |
+| `LocalStart` | number |
+| `Amount` | number |
+| `ExternStart` | number |
+| `Groups` | number |
+| `Priority` | number |
+| `TTL` | number |
+| `Info` | text |
+
+## PROTOCOL_KINET (Kinet1)
+
+| Property | Value |
+|---|---|
+| `OutActive` | text |
+| `InActive` | text |
+| `Info` | text |
+
+## PROTOCOL_PATHPORT (Pathport)
+
+| Property | Value |
+|---|---|
+| `Active` | text |
+| `LocalStart` | number |
+| `Amount` | number |
+| `ExternStart` | number |
+| `TTL` | number |
+| `Info` | text |
+
+## PROTOCOL_SHOWNET (Shownet)
+
+| Property | Value |
+|---|---|
+| `Active` | text |
+| `LocalStart` | number |
+| `Amount` | number |
+| `ExternStart` | number |
+| `Priority` | number |
+| `Info` | text |
+
+## PSN_SYSTEM_COLLECT (TrackingSystems)
+
+| Property | Value |
+|---|---|
+| `Enabled` | text |
+
+## REMOTE_POOL_ANALOG (AnalogRemotes)
+
+| Property | Value |
+|---|---|
+| `Enabled` | On/Off |
+| `CLI` | text |
+
+## REMOTE_POOL_DMX (DMXRemotes)
+
+| Property | Value |
+|---|---|
+| `Enabled` | On/Off |
+| `CLI` | text |
+
+## REMOTE_POOL_MIDI (MidiRemotes)
+
+| Property | Value |
+|---|---|
+| `Enabled` | On/Off |
+| `CLI` | text |
+
+## ROOT_START (Showfile)
+
+| Property | Value |
+|---|---|
+| `Date` | text |
+| `Info` | text |
+
+## SEQUENCE_POOL (SequencePool)
+
+| Property | Value |
+|---|---|
+| `Name` | text |
+
+## SHOW_SETTINGS (Show)
+
+| Property | Value |
+|---|---|
+| `Off` | text |
+| `GoBack` | text |
+| `Goto` | text |
+| `GoFast` | text |
+| `MIB Delay` | text |
+| `MIB Fade` | text |
+| `Startup` | text |
+| `Xfade Reload` | text |
+| `Timecode Record Single User` | text |
+| `Kill with Off Time` | text |
+
+## SOUND_CHANNEL (Soundchannel)
+
+| Property | Value |
+|---|---|
+| `Name` | text |
+
+## SUB_FORM (SubForm)
+
+| Property | Value |
+|---|---|
+| `No.` | number |
+| `Name` | text |
+| `Color` | text |
+
+## SUB_FORM_POINT (SubFormPoint)
+
+| Property | Value |
+|---|---|
+| `No.` | number |
+| `X` | number |
+| `Y` | number |
+| `Mode` | text |
+
+## SURFACE (Surface)
+
+| Property | Value |
+|---|---|
+| `No.` | number |
+| `Name` | text |
+| `Fader Config. CMD Wing` | text |
+| `Fader Config. Fader Wing1` | text |
+| `Fader Config. Fader Wing2` | text |
+| `Fader Config. Wing 2` | text |
+| `Fader Config. Wing 3` | text |
+| `Fader Config. Wing 4` | text |
+| `Disable PageBtns Wing 1` | text |
+| `Disable PageBtns Wing 2` | text |
+| `Disable PageBtns Wing 3` | text |
+| `Disable PageBtns Wing 4` | text |
+| `Screen Config. ExtMon 1` | number |
+| `Screen Config. ExtMon 2` | number |
+| `X Pos. Console` | number |
+| `Y Pos. Console` | number |
+| `X Pos. Wing 1` | number |
+| `X Pos. Wing 2` | number |
+| `X Pos. Wing 3` | number |
+| `X Pos. Wing 4` | number |
+| `Y Pos. Wing 1` | number |
+| `Y Pos. Wing 2` | number |
+| `Y Pos. Wing 3` | number |
+| `Y Pos. Wing 4` | number |
+| `X Pos. ExtMon 1` | number |
+| `Y Pos. ExtMon 1` | number |
+| `X Pos. ExtMon 2` | number |
+| `Y Pos. ExtMon 2` | number |
+
+## TIMECODE_STATUS
+
+| Property | Value |
+|---|---|
+| `No.` | number |
+| `Name` | text |
+| `Time` | text |
+| `Sender IP` | text |
+| `PreRoll` | number |
+| `AfterRoll` | number |
+| `Generator Start Time` | text |
+| `Generator End Time` | text |
+| `Generator Looped` | text |
+| `Generator Time Unit` | text |
+| `Info` | text |
+
+## TIMECONFIG (TimeConfig)
+
+| Property | Value |
+|---|---|
+| `Hour` | number |
+| `Minute` | number |
+| `Second` | number |
+| `Day` | number |
+| `Month` | number |
+| `Year` | number |
+| `Timezone` | number |
+| `Longitude` | number |
+| `Latitude` | number |
+| `Regard Daylight Saving` | On/Off |
+| `Start Day` | number |
+| `Start Month` | number |
+| `End Day` | number |
+| `End Month` | number |
+| `Shift Forward At` | text |
+| `Shift Backward At` | text |
+| `GPS` | text |
+| `NTP Server IP` | text |
+
+## TIMER (Timer)
+
+| Property | Value |
+|---|---|
+| `No.` | number |
+| `Name` | text |
+| `Time` | text |
+| `Timer Mode` | text |
+| `When Restarting` | text |
+| `Time Unit` | text |
+| `Exec Trigger` | text |
+| `Alert Type` | text |
+| `Alert Range` | text |
+| `Countdown Time` | number |
+| `Alert Duration` | text |
+| `Alert Command` | text |
+| `Alert Text` | text |
+| `Info` | text |
+
+## USER_IMAGE (UserImage)
+
+| Property | Value |
+|---|---|
+| `No.` | number |
+| `Name` | text |
+| `Image` | text |
+| `Width` | number |
+| `Height` | number |
+| `Bytes` | number |
+| `Info` | text |
+
+## VIDEO_COMPOSITION (VideoComposition)
+
+| Property | Value |
+|---|---|
+| `Name` | text |
+
+## VIDEO_COMPOSITION_ANI_PARAM (VideoCompositionAniParam)
+
+| Property | Value |
+|---|---|
+| `Time` | number |
+| `PosX` | number |
+| `PosY` | number |
+| `Color` | text |
+| `Flags` | number |
+| `PosX_Scale` | number |
+| `PosX_Attribute` | text |
+| `PosX_Method` | text |
+| `PosY_Scale` | number |
+| `PosY_Attribute` | text |
+| `PosY_Method` | text |
+| `Time_Scale` | number |
+| `Time_Attribute` | text |
+| `Time_Method` | text |
+
+## VIDEO_COMPOSITION_CONTAINER (VideoCompositionContainer)
+
+| Property | Value |
+|---|---|
+| `Name` | text |
+
+## VIDEO_COMPOSITION_TEXT (VideoCompositionText)
+
+| Property | Value |
+|---|---|
+| `Name` | text |
+| `Text` | text |
+| `PosX` | number |
+| `PosY` | number |
+| `Color` | text |
+| `Loop` | text |
+
+## Containers without properties
+
+- `3D_ITEMS` (Items3D)
+- `3D_MODELS` (Models)
+- `3D_OBJECTS` (Objects3D)
+- `3D_RESOURCES` (Resource3D)
+- `AGENDA_COLLECT` (Agendas)
+- `DB_BACKGROUND_IMAGE`
+- `DB_VIDEO_DATA`
+- `DB_VIDEO_WARPER`
+- `DMX_PROFILE_COLLECT` (DMX_Profiles)
+- `DMX_SNAPSHOT_POOL` (DMXSnapshotPool)
+- `DMX_UNIVERSE_COLLECT` (Universes)
+- `EFFECT_POOL_COLLECT` (Effects)
+- `FADE_PATH_POOL` (FadePaths)
+- `FILTER_POOL` (Filters)
+- `FIXTURE_LAYER_COLLECT` (Layers)
+- `FIXTURE_TYPE_COLLECT` (FixtureTypes)
+- `FLIGHT_RECORDING_COLLECT` (FlightRecordings)
+- `FORM_POOL` (Forms)
+- `GEL_POOL_COLLECT` (Gels)
+- `GROUP_POOL_COLLECT` (Groups)
+- `LAYOUT_POOL` (LayoutPool)
+- `LAYOUT_POOL_COLLECT` (Layouts)
+- `LUA_PLUGIN_COLLECT` (Plugins)
+- `MACRO_POOL_COLLECT` (Macros)
+- `MASTER_COLLECT_COLLECT` (MasterSections)
+- `NDP_ROOT` (NDP_Root)
+- `NETWORK_CONFIG` (NetConfig)
+- `NETWORK_PROTOCOL_COLLECT` (DMX_Protocols)
+- `PAGE_POOL_COLLECT` (ExecutorPages)
+- `PRESET_POOL_COLLECT_COLLECT` (Presets)
+- `PRESET_TYPE_COLLECT` (PresetTypes)
+- `PROGRAMMER` (Programmer)
+- `RDM_DATA` (RDM_Data)
+- `RDM_FIXTURE_TYPE_COLLECT` (RDM_Fixture_Types)
+- `RDM_UNIVERSE` (RDM_Universe)
+- `RDM_UNIVERSE_COLLECT` (RDM_Universes)
+- `REMOTE_POOL_COLLECT` (RemoteTypes)
+- `SEQUENCE_POOL_COLLECT` (Sequences)
+- `SETTINGS_COLLECT` (Settings)
+- `SETUP` (EditSetup, LiveSetup)
+- `SHORTCUT_DEFINITION` (ShortcutDefinition)
+- `SONG_POOL` (Songs)
+- `SOUND_SETTINGS` (Sound)
+- `SURFACE_COLLECT` (SurfaceCollect)
+- `TIMECODE_POOL` (Timecodes)
+- `TIMECODE_STATUS_COLLECT` (TimecodeStatus)
+- `TIMER_POOL` (Timers)
+- `USER_COLLECT` (Users)
+- `USER_IMAGE_POOL` (UserImagePool)
+- `USER_PROFILE_COLLECT` (UserProfiles)
+- `USER_STATION_COLLECT`
+- `VIDEO_DATA_CONTAINER` (PixelMapperContainer)
+- `VIDEO_PM_AREA_COLLECT` (PixelMapperAreaCollect)
+- `VIDEO_PM_PANEL_TYPE_COLLECT` (PixelMapperPanelTypeCollect)
+- `WORLD_POOL` (Worlds)
