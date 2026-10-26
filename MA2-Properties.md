@@ -1,6 +1,6 @@
 # grandMA2 object properties
 
-Properties of every grandMA2 object class in the object tree, keyed by the console class (the name the console reports, such as `TIMECONFIG`) with the name the object tree shows beside it. Names and value shapes were read from grandMA2 onPC 3.9.x through the Lua property API (`gma.show.property`); shape is the kind of value seen (number, text, On/Off, Yes/No). No values from any particular station are listed. Classes with no properties are containers, listed at the end.
+Properties of every grandMA2 object class in the object tree, keyed by the console class (the name the console reports, such as `TIMECONFIG`) with the name the object tree shows beside it. Names and value shapes were read from grandMA2 onPC 3.9.61.1 through the Lua property API (`gma.show.property`); shape is the kind of value seen (number, text, On/Off, Yes/No). No values from any particular station are listed. Classes with no properties are containers, listed at the end.
 
 ## 3D_ITEM (Item3D)
 
