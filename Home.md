@@ -4,7 +4,7 @@ Welcome to the grandma-devkit wiki!
 
 ## Object trees
 
-Browse them online at [map.badass.lighting](https://map.badass.lighting) (free Google sign-in), or download the standalone page [index.html](https://github.com/badasslighting/grandma-devkit/raw/main/data/object-trees/index.html) from the repo to use offline.
+Browse them online at [map.badass.lighting](https://map.badass.lighting) (free Google sign-in), or [download the standalone page](https://github.com/badasslighting/grandma-devkit/releases/latest/download/grandma-object-trees.html) (one HTML file) to use offline.
 
 - [MA2 object tree](#grandma2-object-tree)
 - [MA3 object tree](#grandma3-object-tree)
