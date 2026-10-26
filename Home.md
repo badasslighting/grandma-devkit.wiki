@@ -4,6 +4,8 @@ Welcome to the grandma-devkit wiki!
 
 ## Object trees
 
+Browse them online at [map.badass.lighting](https://map.badass.lighting) (free Google sign-in), or download the standalone page [index.html](https://github.com/badasslighting/grandma-devkit/raw/main/data/object-trees/index.html) from the repo to use offline.
+
 - [MA2 object tree](#grandma2-object-tree)
 - [MA3 object tree](#grandma3-object-tree)
 - [MA2 properties](MA2-Properties), [MA3 properties](MA3-Properties) and [MA3 enums](MA3-Enums): every property of every class and the values it accepts
